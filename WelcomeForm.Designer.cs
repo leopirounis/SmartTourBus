@@ -31,14 +31,18 @@
             AthensTour = new Button();
             BerlinTour = new Button();
             BarcelonaTour = new Button();
+            Welcomelabel = new Label();
             SuspendLayout();
             // 
             // AthensTour
             // 
-            AthensTour.Font = new Font("Inter", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            AthensTour.Location = new Point(194, 143);
+            AthensTour.FlatAppearance.BorderSize = 0;
+            AthensTour.FlatStyle = FlatStyle.Flat;
+            AthensTour.Font = new Font("Microsoft Sans Serif", 10.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            AthensTour.Location = new Point(277, 397);
+            AthensTour.Margin = new Padding(5, 5, 5, 5);
             AthensTour.Name = "AthensTour";
-            AthensTour.Size = new Size(111, 47);
+            AthensTour.Size = new Size(204, 75);
             AthensTour.TabIndex = 0;
             AthensTour.Text = "Athens";
             AthensTour.UseVisualStyleBackColor = true;
@@ -46,10 +50,13 @@
             // 
             // BerlinTour
             // 
-            BerlinTour.Font = new Font("Inter", 9F);
-            BerlinTour.Location = new Point(194, 244);
+            BerlinTour.FlatAppearance.BorderSize = 0;
+            BerlinTour.FlatStyle = FlatStyle.Flat;
+            BerlinTour.Font = new Font("Microsoft Sans Serif", 10.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BerlinTour.Location = new Point(277, 536);
+            BerlinTour.Margin = new Padding(5, 5, 5, 5);
             BerlinTour.Name = "BerlinTour";
-            BerlinTour.Size = new Size(111, 47);
+            BerlinTour.Size = new Size(204, 75);
             BerlinTour.TabIndex = 1;
             BerlinTour.Text = "Berlin";
             BerlinTour.UseVisualStyleBackColor = true;
@@ -57,27 +64,47 @@
             // 
             // BarcelonaTour
             // 
-            BarcelonaTour.Font = new Font("Inter", 9F);
-            BarcelonaTour.Location = new Point(194, 338);
+            BarcelonaTour.FlatAppearance.BorderSize = 0;
+            BarcelonaTour.FlatStyle = FlatStyle.Flat;
+            BarcelonaTour.Font = new Font("Microsoft Sans Serif", 10.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BarcelonaTour.Location = new Point(277, 699);
+            BarcelonaTour.Margin = new Padding(5, 5, 5, 5);
             BarcelonaTour.Name = "BarcelonaTour";
-            BarcelonaTour.Size = new Size(111, 47);
+            BarcelonaTour.Size = new Size(204, 75);
             BarcelonaTour.TabIndex = 2;
             BarcelonaTour.Text = "Barcelona";
             BarcelonaTour.UseVisualStyleBackColor = true;
             BarcelonaTour.Click += BarcelonaTour_Click;
             // 
+            // Welcomelabel
+            // 
+            Welcomelabel.AutoSize = true;
+            Welcomelabel.BackColor = Color.WhiteSmoke;
+            Welcomelabel.Font = new Font("Manrope", 13.875F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            Welcomelabel.Location = new Point(221, 213);
+            Welcomelabel.Name = "Welcomelabel";
+            Welcomelabel.Size = new Size(362, 50);
+            Welcomelabel.TabIndex = 3;
+            Welcomelabel.Text = "Welcome Onboard!";
+            // 
             // WelcomeForm
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(551, 616);
+            BackgroundImage = Properties.Resources.Gemini_Generated_Image_8ynge88ynge88yng;
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(837, 982);
+            Controls.Add(Welcomelabel);
             Controls.Add(BarcelonaTour);
             Controls.Add(BerlinTour);
             Controls.Add(AthensTour);
+            DoubleBuffered = true;
+            Margin = new Padding(5, 5, 5, 5);
             Name = "WelcomeForm";
             Text = "WelcomeForm";
             FormClosing += WelcomeForm_FormClosing;
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -85,5 +112,6 @@
         private Button AthensTour;
         private Button BerlinTour;
         private Button BarcelonaTour;
+        private Label Welcomelabel;
     }
 }
