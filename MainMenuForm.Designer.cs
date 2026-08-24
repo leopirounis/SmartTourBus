@@ -70,7 +70,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(714, 573);
+            ClientSize = new Size(654, 605);
             Controls.Add(btnEmployee);
             Controls.Add(btnDriver);
             Controls.Add(btnPassenger);
