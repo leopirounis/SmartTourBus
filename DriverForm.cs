@@ -10,6 +10,7 @@ namespace SmartTourBus
 {
     public partial class DriverForm : Form
     {
+        private bool isNavigatingBack = false;
         public DriverForm()
         {
             InitializeComponent();
@@ -17,13 +18,10 @@ namespace SmartTourBus
 
         private void DriverForm_FormClosing(object sender, FormClosingEventArgs e)
         {
-            Form menu = Application.OpenForms["MainMenuForm"];
-            if (menu != null)
+            // Αν ΔΕΝ πατήσαμε το Back (δηλαδή πατήσαμε το κόκκινο X)
+            if (!isNavigatingBack)
             {
-                menu.Show();
-            }
-            else
-            {
+                // Κλείνει εντελώς όλη η εφαρμογή
                 Application.Exit();
             }
         }
@@ -33,50 +31,13 @@ namespace SmartTourBus
         {
             // Δημιουργία ενός αντικειμένου Random για την παραγωγή τυχαίου αριθμού
             Random rnd = new Random();
-
-            // Παράγει έναν τυχαίο ακέραιο αριθμό από το 1 έως το 4
             int scenario = rnd.Next(1, 5);
 
-            string message = "";
+            // Δημιουργία της δικής μας, προσαρμοσμένης φόρμας αναφοράς
+            AlertForm customAlert = new AlertForm(scenario);
 
-            // Επιλογή διαφορετικού μηνύματος ανάλογα με τον τυχαίο αριθμό
-            switch (scenario)
-            {
-                case 1:
-                    // Το αρχικό σενάριο που είχαμε
-                    message = "SENSOR REPORT:\n\n" +
-                              "✅ Speed and Lane: Within limits.\n\n" +
-                              "☕ Warning: Fatigue detected. Consider ordering a coffee!\n\n" +
-                              "🛑 Safety: Passengers are still alighting, please do not close the doors.";
-                    break;
-
-                case 2:
-                    // Σενάριο: Όλα βαίνουν καλώς (Ιδανική κατάσταση)
-                    message = "SENSOR REPORT:\n\n" +
-                              "✅ Speed: 40 km/h (Optimal).\n\n" +
-                              "✅ Lane assist: Active and stable.\n\n" +
-                              "✅ Safety: All doors secured. Ready to depart.";
-                    break;
-
-                case 3:
-                    // Σενάριο: Παραβίαση ορίου ταχύτητας
-                    message = "SENSOR REPORT:\n\n" +
-                              "⚠️ Warning: Speed limit exceeded! Please slow down.\n\n" +
-                              "✅ Driver state: Alert.\n\n" +
-                              "✅ Safety: Doors are safely closed.";
-                    break;
-
-                case 4:
-                    // Σενάριο: Παρεκτροπή λωρίδας και κούραση
-                    message = "SENSOR REPORT:\n\n" +
-                              "⚠️ Warning: Lane departure detected!\n\n" +
-                              "☕ System suggestion: Fatigue detected. Consider ordering a coffee.\n\n" +
-                              "✅ Safety: Passengers safely seated.";
-                    break;
-            }
-
-            // Εμφάνιση του επιλεγμένου τυχαίου μηνύματος
-            MessageBox.Show(message, "Dash Report");
+            // Το ShowDialog() σταματάει την οθόνη από πίσω και πετάει τη φόρμα σαν κανονικό MessageBox!
+            customAlert.ShowDialog();
         }
 
         // 2. Άνοιγμα φόρμας "Κλιματισμός"
@@ -97,7 +58,14 @@ namespace SmartTourBus
 
         private void btnBack_Click(object sender, EventArgs e)
         {
-            this.Close(); // Το .Close() θα ενεργοποιήσει αυτόματα το FormClosing από πάνω
+            // Ενημερώνουμε το σύστημα ότι πάμε πίσω στο Κεντρικό Μενού
+            isNavigatingBack = true;
+
+            // Εμφανίζουμε το Κεντρικό Μενού
+            Application.OpenForms["MainMenuForm"]?.Show();
+
+            // Κλείνουμε το ταμπλό του οδηγού
+            this.Close();
         }
     }
 }
