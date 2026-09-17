@@ -35,10 +35,11 @@
             // 
             // btnPassenger
             // 
-            btnPassenger.Font = new Font("Inter", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnPassenger.Location = new Point(268, 165);
+            btnPassenger.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnPassenger.Location = new Point(436, 264);
+            btnPassenger.Margin = new Padding(5);
             btnPassenger.Name = "btnPassenger";
-            btnPassenger.Size = new Size(111, 47);
+            btnPassenger.Size = new Size(180, 75);
             btnPassenger.TabIndex = 1;
             btnPassenger.Text = "Passenger";
             btnPassenger.UseVisualStyleBackColor = true;
@@ -46,10 +47,11 @@
             // 
             // btnDriver
             // 
-            btnDriver.Font = new Font("Inter", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnDriver.Location = new Point(268, 257);
+            btnDriver.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnDriver.Location = new Point(436, 411);
+            btnDriver.Margin = new Padding(5);
             btnDriver.Name = "btnDriver";
-            btnDriver.Size = new Size(111, 47);
+            btnDriver.Size = new Size(180, 75);
             btnDriver.TabIndex = 2;
             btnDriver.Text = "Driver";
             btnDriver.UseVisualStyleBackColor = true;
@@ -57,10 +59,11 @@
             // 
             // btnEmployee
             // 
-            btnEmployee.Font = new Font("Inter", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnEmployee.Location = new Point(268, 350);
+            btnEmployee.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnEmployee.Location = new Point(436, 560);
+            btnEmployee.Margin = new Padding(5);
             btnEmployee.Name = "btnEmployee";
-            btnEmployee.Size = new Size(111, 47);
+            btnEmployee.Size = new Size(180, 75);
             btnEmployee.TabIndex = 3;
             btnEmployee.Text = "Employee";
             btnEmployee.UseVisualStyleBackColor = true;
@@ -68,12 +71,14 @@
             // 
             // MainMenuForm
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(654, 605);
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(1063, 968);
             Controls.Add(btnEmployee);
             Controls.Add(btnDriver);
             Controls.Add(btnPassenger);
+            Margin = new Padding(5);
             Name = "MainMenuForm";
             Text = "Menu";
             FormClosing += MainMenuForm_FormClosing;

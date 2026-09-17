@@ -10,7 +10,7 @@ namespace SmartTourBus
 {
     public partial class MainMenuForm : Form
     {
-        private string currentTour;
+        private string currentTour; 
 
         // Ο Constructor δέχεται την πόλη από την WelcomeForm
         public MainMenuForm(string tour)
