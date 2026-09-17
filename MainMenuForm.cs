@@ -17,7 +17,19 @@ namespace SmartTourBus
         {
             InitializeComponent();
             currentTour = tour;
-            this.Text = "Κύριο Μενού - " + currentTour; // Εμφάνιση του τίτλου της διαδρομής
+            this.Text = "Κύριο Μενού - " + currentTour;
+            if (currentTour == "Athens Tour")
+            {
+                this.BackgroundImage = Properties.Resources.Athens_Tour;
+            }
+            else if (currentTour == "Berlin Tour")
+            {
+                this.BackgroundImage = Properties.Resources.Berlin_Tour;
+            }
+            else if (currentTour == "Barcelona Tour") {
+                this.BackgroundImage = Properties.Resources.Barcelona_tour; 
+            }
+            // Εμφάνιση του τίτλου της διαδρομής
         }
 
         private void btnPassenger_Click(object sender, EventArgs e)
