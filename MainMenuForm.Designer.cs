@@ -37,7 +37,7 @@
             // btnPassenger
             // 
             btnPassenger.Anchor = AnchorStyles.None;
-            btnPassenger.Font = new Font("Microsoft Sans Serif", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnPassenger.Font = new Font("Segoe UI", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnPassenger.Location = new Point(510, 329);
             btnPassenger.Margin = new Padding(5);
             btnPassenger.Name = "btnPassenger";
@@ -50,7 +50,7 @@
             // btnDriver
             // 
             btnDriver.Anchor = AnchorStyles.None;
-            btnDriver.Font = new Font("Microsoft Sans Serif", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnDriver.Font = new Font("Segoe UI", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnDriver.Location = new Point(510, 488);
             btnDriver.Margin = new Padding(5);
             btnDriver.Name = "btnDriver";
@@ -63,7 +63,7 @@
             // btnEmployee
             // 
             btnEmployee.Anchor = AnchorStyles.None;
-            btnEmployee.Font = new Font("Microsoft Sans Serif", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnEmployee.Font = new Font("Segoe UI", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnEmployee.Location = new Point(510, 653);
             btnEmployee.Margin = new Padding(5);
             btnEmployee.Name = "btnEmployee";

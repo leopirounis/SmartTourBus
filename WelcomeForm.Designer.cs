@@ -39,7 +39,7 @@
             AthensTour.Anchor = AnchorStyles.None;
             AthensTour.FlatAppearance.BorderSize = 0;
             AthensTour.FlatStyle = FlatStyle.Flat;
-            AthensTour.Font = new Font("Microsoft Sans Serif", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            AthensTour.Font = new Font("Segoe UI", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
             AthensTour.Location = new Point(361, 417);
             AthensTour.Margin = new Padding(5);
             AthensTour.Name = "AthensTour";
@@ -54,7 +54,7 @@
             BerlinTour.Anchor = AnchorStyles.None;
             BerlinTour.FlatAppearance.BorderSize = 0;
             BerlinTour.FlatStyle = FlatStyle.Flat;
-            BerlinTour.Font = new Font("Microsoft Sans Serif", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BerlinTour.Font = new Font("Segoe UI", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
             BerlinTour.Location = new Point(361, 556);
             BerlinTour.Margin = new Padding(5);
             BerlinTour.Name = "BerlinTour";
@@ -69,7 +69,7 @@
             BarcelonaTour.Anchor = AnchorStyles.None;
             BarcelonaTour.FlatAppearance.BorderSize = 0;
             BarcelonaTour.FlatStyle = FlatStyle.Flat;
-            BarcelonaTour.Font = new Font("Microsoft Sans Serif", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BarcelonaTour.Font = new Font("Segoe UI", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
             BarcelonaTour.Location = new Point(361, 719);
             BarcelonaTour.Margin = new Padding(5);
             BarcelonaTour.Name = "BarcelonaTour";
@@ -84,11 +84,11 @@
             Welcomelabel.Anchor = AnchorStyles.None;
             Welcomelabel.AutoSize = true;
             Welcomelabel.BackColor = Color.Transparent;
-            Welcomelabel.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            Welcomelabel.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Welcomelabel.ForeColor = SystemColors.Control;
             Welcomelabel.Location = new Point(260, 262);
             Welcomelabel.Name = "Welcomelabel";
-            Welcomelabel.Size = new Size(454, 55);
+            Welcomelabel.Size = new Size(465, 65);
             Welcomelabel.TabIndex = 3;
             Welcomelabel.Text = "Welcome Onboard!";
             // 
