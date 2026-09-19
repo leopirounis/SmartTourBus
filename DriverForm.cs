@@ -11,10 +11,30 @@ namespace SmartTourBus
     public partial class DriverForm : Form
     {
         private bool isNavigatingBack = false;
-        public DriverForm()
+        public DriverForm(string cityTour)
         {
             InitializeComponent();
+
+            // Επιλογή της σωστής εικόνας από τα Resources με βάση το cityTour
+            if (cityTour == "Athens Tour")
+            {
+                this.BackgroundImage = Properties.Resources.athens_dash;
+            }
+            else if (cityTour == "Berlin Tour")
+            {
+                this.BackgroundImage = Properties.Resources.berlin_dash;
+            }
+            else if (cityTour == "Barcelona Tour")
+            {
+                this.BackgroundImage = Properties.Resources.barcelona_dash;
+            }
+
+            // Δυναμική προσαρμογή μεγέθους ώστε να καλύπτει όλο το παράθυρο
+            this.BackgroundImageLayout = ImageLayout.Stretch;
         }
+
+   
+
 
         private void DriverForm_FormClosing(object sender, FormClosingEventArgs e)
         {

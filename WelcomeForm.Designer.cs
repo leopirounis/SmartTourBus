@@ -36,11 +36,12 @@
             // 
             // AthensTour
             // 
+            AthensTour.Anchor = AnchorStyles.None;
             AthensTour.FlatAppearance.BorderSize = 0;
             AthensTour.FlatStyle = FlatStyle.Flat;
-            AthensTour.Font = new Font("Microsoft Sans Serif", 10.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            AthensTour.Location = new Point(277, 397);
-            AthensTour.Margin = new Padding(5, 5, 5, 5);
+            AthensTour.Font = new Font("Microsoft Sans Serif", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            AthensTour.Location = new Point(361, 417);
+            AthensTour.Margin = new Padding(5);
             AthensTour.Name = "AthensTour";
             AthensTour.Size = new Size(204, 75);
             AthensTour.TabIndex = 0;
@@ -50,11 +51,12 @@
             // 
             // BerlinTour
             // 
+            BerlinTour.Anchor = AnchorStyles.None;
             BerlinTour.FlatAppearance.BorderSize = 0;
             BerlinTour.FlatStyle = FlatStyle.Flat;
-            BerlinTour.Font = new Font("Microsoft Sans Serif", 10.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            BerlinTour.Location = new Point(277, 536);
-            BerlinTour.Margin = new Padding(5, 5, 5, 5);
+            BerlinTour.Font = new Font("Microsoft Sans Serif", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BerlinTour.Location = new Point(361, 556);
+            BerlinTour.Margin = new Padding(5);
             BerlinTour.Name = "BerlinTour";
             BerlinTour.Size = new Size(204, 75);
             BerlinTour.TabIndex = 1;
@@ -64,11 +66,12 @@
             // 
             // BarcelonaTour
             // 
+            BarcelonaTour.Anchor = AnchorStyles.None;
             BarcelonaTour.FlatAppearance.BorderSize = 0;
             BarcelonaTour.FlatStyle = FlatStyle.Flat;
-            BarcelonaTour.Font = new Font("Microsoft Sans Serif", 10.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            BarcelonaTour.Location = new Point(277, 699);
-            BarcelonaTour.Margin = new Padding(5, 5, 5, 5);
+            BarcelonaTour.Font = new Font("Microsoft Sans Serif", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BarcelonaTour.Location = new Point(361, 719);
+            BarcelonaTour.Margin = new Padding(5);
             BarcelonaTour.Name = "BarcelonaTour";
             BarcelonaTour.Size = new Size(204, 75);
             BarcelonaTour.TabIndex = 2;
@@ -78,12 +81,14 @@
             // 
             // Welcomelabel
             // 
+            Welcomelabel.Anchor = AnchorStyles.None;
             Welcomelabel.AutoSize = true;
-            Welcomelabel.BackColor = Color.WhiteSmoke;
-            Welcomelabel.Font = new Font("Manrope", 13.875F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            Welcomelabel.Location = new Point(221, 213);
+            Welcomelabel.BackColor = Color.Transparent;
+            Welcomelabel.Font = new Font("Microsoft Sans Serif", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            Welcomelabel.ForeColor = SystemColors.Control;
+            Welcomelabel.Location = new Point(260, 262);
             Welcomelabel.Name = "Welcomelabel";
-            Welcomelabel.Size = new Size(362, 50);
+            Welcomelabel.Size = new Size(454, 55);
             Welcomelabel.TabIndex = 3;
             Welcomelabel.Text = "Welcome Onboard!";
             // 
@@ -93,13 +98,13 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = Properties.Resources.Gemini_Generated_Image_8ynge88ynge88yng;
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(837, 982);
+            ClientSize = new Size(935, 1156);
             Controls.Add(Welcomelabel);
             Controls.Add(BarcelonaTour);
             Controls.Add(BerlinTour);
             Controls.Add(AthensTour);
             DoubleBuffered = true;
-            Margin = new Padding(5, 5, 5, 5);
+            Margin = new Padding(5);
             Name = "WelcomeForm";
             Text = "WelcomeForm";
             FormClosing += WelcomeForm_FormClosing;

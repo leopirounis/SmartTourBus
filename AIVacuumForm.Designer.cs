@@ -39,18 +39,24 @@
             // 
             // progressBarVacuum
             // 
-            progressBarVacuum.Location = new Point(130, 193);
+            progressBarVacuum.Anchor = AnchorStyles.None;
+            progressBarVacuum.Location = new Point(318, 447);
+            progressBarVacuum.Margin = new Padding(5);
             progressBarVacuum.Name = "progressBarVacuum";
-            progressBarVacuum.Size = new Size(523, 62);
+            progressBarVacuum.Size = new Size(1046, 99);
             progressBarVacuum.TabIndex = 0;
             // 
             // lblStatus
             // 
+            lblStatus.Anchor = AnchorStyles.None;
             lblStatus.AutoSize = true;
-            lblStatus.Font = new Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblStatus.Location = new Point(130, 149);
+            lblStatus.BackColor = Color.Transparent;
+            lblStatus.Font = new Font("Segoe UI", 16.125F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblStatus.ForeColor = Color.DodgerBlue;
+            lblStatus.Location = new Point(318, 373);
+            lblStatus.Margin = new Padding(5, 0, 5, 0);
             lblStatus.Name = "lblStatus";
-            lblStatus.Size = new Size(102, 31);
+            lblStatus.Size = new Size(201, 59);
             lblStatus.TabIndex = 1;
             lblStatus.Text = "lblStatus";
             // 
@@ -58,9 +64,10 @@
             // 
             btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnBack.Location = new Point(665, 388);
+            btnBack.Location = new Point(1412, 952);
+            btnBack.Margin = new Padding(5);
             btnBack.Name = "btnBack";
-            btnBack.Size = new Size(134, 45);
+            btnBack.Size = new Size(218, 72);
             btnBack.TabIndex = 6;
             btnBack.Text = "Back";
             btnBack.UseVisualStyleBackColor = true;
@@ -68,46 +75,58 @@
             // 
             // lblResult
             // 
+            lblResult.Anchor = AnchorStyles.None;
             lblResult.AutoSize = true;
-            lblResult.Font = new Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblResult.Location = new Point(130, 275);
+            lblResult.BackColor = Color.Transparent;
+            lblResult.Font = new Font("Segoe UI", 16.125F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblResult.ForeColor = SystemColors.ActiveCaptionText;
+            lblResult.Location = new Point(318, 588);
+            lblResult.Margin = new Padding(5, 0, 5, 0);
             lblResult.Name = "lblResult";
-            lblResult.Size = new Size(102, 31);
+            lblResult.Size = new Size(200, 59);
             lblResult.TabIndex = 7;
             lblResult.Text = "lblResult";
             // 
             // title
             // 
             title.Anchor = AnchorStyles.Top;
+            title.BackColor = Color.Transparent;
             title.Font = new Font("Segoe UI", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            title.Location = new Point(297, 19);
+            title.ForeColor = Color.DodgerBlue;
+            title.Location = new Point(395, 25);
+            title.Margin = new Padding(5, 0, 5, 0);
             title.Name = "title";
-            title.Size = new Size(191, 54);
+            title.Size = new Size(813, 86);
             title.TabIndex = 8;
-            title.Text = "AI Vacuum";
+            title.Text = "Hey I'm CLEO, your AI Vacuum!";
+            title.Click += title_Click;
             // 
             // titlePanel
             // 
+            titlePanel.BackColor = Color.Transparent;
             titlePanel.BorderStyle = BorderStyle.FixedSingle;
             titlePanel.Controls.Add(title);
             titlePanel.Dock = DockStyle.Top;
             titlePanel.Location = new Point(0, 0);
+            titlePanel.Margin = new Padding(5);
             titlePanel.Name = "titlePanel";
-            titlePanel.Size = new Size(811, 85);
+            titlePanel.Size = new Size(1649, 135);
             titlePanel.TabIndex = 9;
             // 
             // AIVacuumForm
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(811, 445);
+            ClientSize = new Size(1649, 1043);
             Controls.Add(titlePanel);
             Controls.Add(lblResult);
             Controls.Add(btnBack);
             Controls.Add(lblStatus);
             Controls.Add(progressBarVacuum);
+            Margin = new Padding(5);
             Name = "AIVacuumForm";
             Text = "AIVacuumForm";
+            Load += AIVacuumForm_Load;
             titlePanel.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();

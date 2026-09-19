@@ -21,7 +21,7 @@ namespace SmartTourBus
             {
                 case 1:
                     lblLine1.Text = "✅ Speed and Lane: Within limits.";
-                    lblLine1.ForeColor = Color.Green;
+                    lblLine1.ForeColor = Color.LightGreen;
 
                     lblLine2.Text = "☕ Warning: Fatigue detected. Consider ordering a coffee!";
                     lblLine2.ForeColor = Color.DarkOrange;
@@ -32,13 +32,13 @@ namespace SmartTourBus
 
                 case 2:
                     lblLine1.Text = "✅ Speed: 40 km/h (Optimal).";
-                    lblLine1.ForeColor = Color.Green;
+                    lblLine1.ForeColor = Color.LightGreen;
 
                     lblLine2.Text = "✅ Lane assist: Active and stable.";
-                    lblLine2.ForeColor = Color.Green;
+                    lblLine2.ForeColor = Color.LightGreen;
 
                     lblLine3.Text = "✅ Safety: All doors secured. Ready to depart.";
-                    lblLine3.ForeColor = Color.Green;
+                    lblLine3.ForeColor = Color.LightGreen;
                     break;
 
                 case 3:
@@ -46,10 +46,10 @@ namespace SmartTourBus
                     lblLine1.ForeColor = Color.Red;
 
                     lblLine2.Text = "✅ Driver state: Alert.";
-                    lblLine2.ForeColor = Color.Green;
+                    lblLine2.ForeColor = Color.LightGreen;
 
                     lblLine3.Text = "✅ Safety: Doors are safely closed.";
-                    lblLine3.ForeColor = Color.Green;
+                    lblLine3.ForeColor = Color.LightGreen;
                     break;
 
                 case 4:
@@ -60,7 +60,7 @@ namespace SmartTourBus
                     lblLine2.ForeColor = Color.DarkOrange;
 
                     lblLine3.Text = "✅ Safety: Passengers safely seated.";
-                    lblLine3.ForeColor = Color.Green;
+                    lblLine3.ForeColor = Color.LightGreen;
                     break;
             }
         }

@@ -31,15 +31,17 @@
             btnPassenger = new Button();
             btnDriver = new Button();
             btnEmployee = new Button();
+            btnBack = new Button();
             SuspendLayout();
             // 
             // btnPassenger
             // 
-            btnPassenger.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnPassenger.Location = new Point(436, 264);
+            btnPassenger.Anchor = AnchorStyles.None;
+            btnPassenger.Font = new Font("Microsoft Sans Serif", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnPassenger.Location = new Point(510, 329);
             btnPassenger.Margin = new Padding(5);
             btnPassenger.Name = "btnPassenger";
-            btnPassenger.Size = new Size(180, 75);
+            btnPassenger.Size = new Size(196, 87);
             btnPassenger.TabIndex = 1;
             btnPassenger.Text = "Passenger";
             btnPassenger.UseVisualStyleBackColor = true;
@@ -47,11 +49,12 @@
             // 
             // btnDriver
             // 
-            btnDriver.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnDriver.Location = new Point(436, 411);
+            btnDriver.Anchor = AnchorStyles.None;
+            btnDriver.Font = new Font("Microsoft Sans Serif", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnDriver.Location = new Point(510, 488);
             btnDriver.Margin = new Padding(5);
             btnDriver.Name = "btnDriver";
-            btnDriver.Size = new Size(180, 75);
+            btnDriver.Size = new Size(196, 89);
             btnDriver.TabIndex = 2;
             btnDriver.Text = "Driver";
             btnDriver.UseVisualStyleBackColor = true;
@@ -59,22 +62,37 @@
             // 
             // btnEmployee
             // 
-            btnEmployee.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnEmployee.Location = new Point(436, 560);
+            btnEmployee.Anchor = AnchorStyles.None;
+            btnEmployee.Font = new Font("Microsoft Sans Serif", 13.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnEmployee.Location = new Point(510, 653);
             btnEmployee.Margin = new Padding(5);
             btnEmployee.Name = "btnEmployee";
-            btnEmployee.Size = new Size(180, 75);
+            btnEmployee.Size = new Size(196, 90);
             btnEmployee.TabIndex = 3;
             btnEmployee.Text = "Employee";
             btnEmployee.UseVisualStyleBackColor = true;
             btnEmployee.Click += btnEmployee_Click;
+            // 
+            // btnBack
+            // 
+            btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnBack.Location = new Point(1014, 1057);
+            btnBack.Margin = new Padding(5);
+            btnBack.Name = "btnBack";
+            btnBack.Size = new Size(218, 72);
+            btnBack.TabIndex = 6;
+            btnBack.Text = "Back";
+            btnBack.UseVisualStyleBackColor = true;
+            btnBack.Click += btnBack_Click;
             // 
             // MainMenuForm
             // 
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(1063, 968);
+            ClientSize = new Size(1246, 1143);
+            Controls.Add(btnBack);
             Controls.Add(btnEmployee);
             Controls.Add(btnDriver);
             Controls.Add(btnPassenger);
@@ -90,5 +108,6 @@
         private Button btnPassenger;
         private Button btnDriver;
         private Button btnEmployee;
+        private Button btnBack;
     }
 }

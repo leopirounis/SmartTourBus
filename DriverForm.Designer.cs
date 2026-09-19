@@ -40,31 +40,38 @@
             // 
             // panel1
             // 
+            panel1.BackColor = Color.Transparent;
             panel1.BorderStyle = BorderStyle.FixedSingle;
             panel1.Controls.Add(label1);
             panel1.Dock = DockStyle.Top;
             panel1.Location = new Point(0, 0);
+            panel1.Margin = new Padding(5);
             panel1.Name = "panel1";
-            panel1.Size = new Size(963, 73);
+            panel1.Size = new Size(1565, 116);
             panel1.TabIndex = 0;
             // 
             // label1
             // 
             label1.Anchor = AnchorStyles.Top;
             label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 22.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(363, 8);
+            label1.ForeColor = SystemColors.ButtonHighlight;
+            label1.Location = new Point(573, 19);
+            label1.Margin = new Padding(5, 0, 5, 0);
             label1.Name = "label1";
-            label1.Size = new Size(264, 50);
+            label1.Size = new Size(427, 81);
             label1.TabIndex = 0;
             label1.Text = "Driver's Menu";
             // 
             // btnDrivingDash
             // 
+            btnDrivingDash.Anchor = AnchorStyles.None;
             btnDrivingDash.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnDrivingDash.Location = new Point(401, 172);
+            btnDrivingDash.Location = new Point(652, 275);
+            btnDrivingDash.Margin = new Padding(5);
             btnDrivingDash.Name = "btnDrivingDash";
-            btnDrivingDash.Size = new Size(182, 45);
+            btnDrivingDash.Size = new Size(296, 72);
             btnDrivingDash.TabIndex = 1;
             btnDrivingDash.Text = "Sensor Report";
             btnDrivingDash.UseVisualStyleBackColor = true;
@@ -72,10 +79,12 @@
             // 
             // btnClimateControl
             // 
+            btnClimateControl.Anchor = AnchorStyles.None;
             btnClimateControl.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnClimateControl.Location = new Point(401, 262);
+            btnClimateControl.Location = new Point(652, 419);
+            btnClimateControl.Margin = new Padding(5);
             btnClimateControl.Name = "btnClimateControl";
-            btnClimateControl.Size = new Size(182, 49);
+            btnClimateControl.Size = new Size(296, 78);
             btnClimateControl.TabIndex = 2;
             btnClimateControl.Text = "Climate Control ";
             btnClimateControl.UseVisualStyleBackColor = true;
@@ -83,10 +92,12 @@
             // 
             // btnAIVacuum
             // 
+            btnAIVacuum.Anchor = AnchorStyles.None;
             btnAIVacuum.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnAIVacuum.Location = new Point(401, 357);
+            btnAIVacuum.Location = new Point(652, 571);
+            btnAIVacuum.Margin = new Padding(5);
             btnAIVacuum.Name = "btnAIVacuum";
-            btnAIVacuum.Size = new Size(182, 49);
+            btnAIVacuum.Size = new Size(296, 78);
             btnAIVacuum.TabIndex = 3;
             btnAIVacuum.Text = "AI Vacuum";
             btnAIVacuum.UseVisualStyleBackColor = true;
@@ -94,10 +105,12 @@
             // 
             // btnDriverOrder
             // 
+            btnDriverOrder.Anchor = AnchorStyles.None;
             btnDriverOrder.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnDriverOrder.Location = new Point(401, 450);
+            btnDriverOrder.Location = new Point(652, 720);
+            btnDriverOrder.Margin = new Padding(5);
             btnDriverOrder.Name = "btnDriverOrder";
-            btnDriverOrder.Size = new Size(182, 49);
+            btnDriverOrder.Size = new Size(296, 78);
             btnDriverOrder.TabIndex = 4;
             btnDriverOrder.Text = "Order";
             btnDriverOrder.UseVisualStyleBackColor = true;
@@ -106,9 +119,10 @@
             // 
             btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnBack.Location = new Point(817, 547);
+            btnBack.Location = new Point(1328, 875);
+            btnBack.Margin = new Padding(5);
             btnBack.Name = "btnBack";
-            btnBack.Size = new Size(134, 45);
+            btnBack.Size = new Size(218, 72);
             btnBack.TabIndex = 5;
             btnBack.Text = "Back";
             btnBack.UseVisualStyleBackColor = true;
@@ -116,15 +130,17 @@
             // 
             // DriverForm
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(963, 604);
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(1565, 966);
             Controls.Add(btnBack);
             Controls.Add(btnDriverOrder);
             Controls.Add(btnAIVacuum);
             Controls.Add(btnClimateControl);
             Controls.Add(btnDrivingDash);
             Controls.Add(panel1);
+            Margin = new Padding(5);
             Name = "DriverForm";
             Text = "Driver";
             FormClosing += DriverForm_FormClosing;

@@ -10,7 +10,9 @@ namespace SmartTourBus
 {
     public partial class MainMenuForm : Form
     {
-        private string currentTour; 
+        private string currentTour;
+        private bool isNavigatingBack = false;
+
 
         // Ο Constructor δέχεται την πόλη από την WelcomeForm
         public MainMenuForm(string tour)
@@ -26,8 +28,9 @@ namespace SmartTourBus
             {
                 this.BackgroundImage = Properties.Resources.Berlin_Tour;
             }
-            else if (currentTour == "Barcelona Tour") {
-                this.BackgroundImage = Properties.Resources.Barcelona_tour; 
+            else if (currentTour == "Barcelona Tour")
+            {
+                this.BackgroundImage = Properties.Resources.Barcelona_tour;
             }
             // Εμφάνιση του τίτλου της διαδρομής
         }
@@ -41,10 +44,12 @@ namespace SmartTourBus
 
         private void btnDriver_Click(object sender, EventArgs e)
         {
-            DriverForm driverWin = new DriverForm();
+            // Περνάμε τη μεταβλητή currentTour (π.χ. "Athens Tour") στο DriverForm
+            DriverForm driverWin = new DriverForm(currentTour);
             driverWin.Show();
             this.Hide();
         }
+
 
         private void btnEmployee_Click(object sender, EventArgs e)
         {
@@ -53,19 +58,31 @@ namespace SmartTourBus
             this.Hide();
         }
 
-        private void MainMenuForm_FormClosing(object sender, FormClosingEventArgs e)
+        private void btnBack_Click(object sender, EventArgs e)
         {
+            // Ενημερώνουμε το σύστημα ότι πάμε πίσω
+            isNavigatingBack = true;
+
             // Ψάχνει αν η WelcomeForm είναι ανοιχτή κάπου στο παρασκήνιο και τη δείχνει
             Form welcome = Application.OpenForms["WelcomeForm"];
             if (welcome != null)
             {
                 welcome.Show();
             }
-            else
+
+            // Κλείνει το Main Menu
+            this.Close();
+        }
+
+        private void MainMenuForm_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            // Αν ΔΕΝ πατήσαμε το Back (δηλαδή πατήσαμε το κόκκινο X)
+            if (!isNavigatingBack)
             {
-                // Αν για κάποιο λόγο δεν βρεθεί, κλείνει τελείως η εφαρμογή
+                // Τερματίζει οριστικά όλη την εφαρμογή
                 Application.Exit();
             }
         }
+
     }
 }
