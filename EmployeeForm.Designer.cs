@@ -35,7 +35,7 @@
             // 
             btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnBack.Location = new Point(777, 529);
+            btnBack.Location = new Point(365, 646);
             btnBack.Name = "btnBack";
             btnBack.Size = new Size(134, 45);
             btnBack.TabIndex = 7;
@@ -47,8 +47,11 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(923, 586);
+            BackgroundImage = Properties.Resources.employee;
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(511, 703);
             Controls.Add(btnBack);
+            DoubleBuffered = true;
             Name = "EmployeeForm";
             Text = "EmployeeForm";
             FormClosing += EmployeeForm_FormClosing;
