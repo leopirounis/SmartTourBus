@@ -34,6 +34,7 @@
             btnEcoMode = new Button();
             lblSystems = new Label();
             lblEcoFeedback = new Label();
+            cabin_air_label = new Label();
             SuspendLayout();
             // 
             // btnBack
@@ -108,6 +109,19 @@
             lblEcoFeedback.TabIndex = 11;
             lblEcoFeedback.Text = "lblEcoFeedback";
             // 
+            // cabin_air_label
+            // 
+            cabin_air_label.Anchor = AnchorStyles.None;
+            cabin_air_label.BackColor = Color.Transparent;
+            cabin_air_label.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            cabin_air_label.ForeColor = Color.Aqua;
+            cabin_air_label.Location = new Point(370, 162);
+            cabin_air_label.Name = "cabin_air_label";
+            cabin_air_label.Size = new Size(82, 32);
+            cabin_air_label.TabIndex = 12;
+            cabin_air_label.Text = "Optimal";
+            cabin_air_label.Click += label1_Click;
+            // 
             // ClimateControlForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -115,6 +129,7 @@
             BackgroundImage = Properties.Resources.climate_control;
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(933, 603);
+            Controls.Add(cabin_air_label);
             Controls.Add(lblEcoFeedback);
             Controls.Add(lblSystems);
             Controls.Add(btnEcoMode);
@@ -136,5 +151,6 @@
         private Button btnEcoMode;
         private Label lblSystems;
         private Label lblEcoFeedback;
+        private Label cabin_air_label;
     }
 }
