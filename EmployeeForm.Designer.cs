@@ -53,7 +53,7 @@
             Controls.Add(btnBack);
             DoubleBuffered = true;
             Name = "EmployeeForm";
-            Text = "EmployeeForm";
+            Text = "Employee ";
             FormClosing += EmployeeForm_FormClosing;
             ResumeLayout(false);
         }
