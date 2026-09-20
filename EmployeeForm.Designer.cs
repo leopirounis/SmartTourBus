@@ -28,13 +28,27 @@
         /// </summary>
         private void InitializeComponent()
         {
+            btnBack = new Button();
             SuspendLayout();
+            // 
+            // btnBack
+            // 
+            btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnBack.Location = new Point(777, 529);
+            btnBack.Name = "btnBack";
+            btnBack.Size = new Size(134, 45);
+            btnBack.TabIndex = 7;
+            btnBack.Text = "Back";
+            btnBack.UseVisualStyleBackColor = true;
+            btnBack.Click += btnBack_Click;
             // 
             // EmployeeForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(923, 586);
+            Controls.Add(btnBack);
             Name = "EmployeeForm";
             Text = "EmployeeForm";
             FormClosing += EmployeeForm_FormClosing;
@@ -42,5 +56,7 @@
         }
 
         #endregion
+
+        private Button btnBack;
     }
 }

@@ -10,20 +10,31 @@ namespace SmartTourBus
 {
     public partial class EmployeeForm : Form
     {
+        private bool isNavigatingBack = false;
+
         public EmployeeForm()
         {
             InitializeComponent();
         }
 
+        private void btnBack_Click(object sender, EventArgs e)
+        {
+            // Ενημερώνουμε το σύστημα ότι επιστρέφουμε στο Main Menu
+            isNavigatingBack = true;
+
+            // Εμφανίζουμε το Κεντρικό Μενού
+            Application.OpenForms["MainMenuForm"]?.Show();
+
+            // Κλείνουμε τη φόρμα του υπαλλήλου
+            this.Close();
+        }
+
         private void EmployeeForm_FormClosing(object sender, FormClosingEventArgs e)
         {
-            Form menu = Application.OpenForms["MainMenuForm"];
-            if (menu != null)
+            // Αν ΔΕΝ πατήσαμε το Back (δηλαδή πατήσαμε το κόκκινο X)
+            if (!isNavigatingBack)
             {
-                menu.Show();
-            }
-            else
-            {
+                // Τερματίζεται οριστικά όλη η εφαρμογή
                 Application.Exit();
             }
         }

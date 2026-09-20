@@ -59,7 +59,7 @@ namespace SmartTourBus
             }
         }
 
-        // Κουμπί Θέρμανσης (Toggle On/Off)
+        // Κουμπί Θέρμανσης 
         private void btnHeating_Click(object sender, EventArgs e)
         {
             if (!isHeatingOn) // Αν ήταν OFF, το κάνουμε ON
@@ -89,7 +89,7 @@ namespace SmartTourBus
             }
         }
 
-        // Κουμπί Eco (Toggle On/Off)
+        // Κουμπί Eco 
         private void btnEcoMode_Click(object sender, EventArgs e)
         {
             if (!isEcoModeOn) // Αν ήταν OFF, το κάνουμε ON (σβήνει τα πάντα)
