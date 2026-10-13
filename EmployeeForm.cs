@@ -15,26 +15,36 @@ namespace SmartTourBus
         public EmployeeForm()
         {
             InitializeComponent();
+            this.FormClosing += new FormClosingEventHandler(EmployeeForm_FormClosing);
+        }
+
+        // Κουμπί για άνοιγμα της διαχείρισης οροφής & ενέργειας
+        private void btnOpenRoofManagement_Click(object sender, EventArgs e)
+        {
+            RoofManagementForm roofForm = new RoofManagementForm();
+            roofForm.Show();
+            this.Hide();
+        }
+
+        // Κουμπί για αποδοχή παραγγελιών από καφετέριες
+        private void btnReceiveOrder_Click(object sender, EventArgs e)
+        {
+            OrderManagementForm orderForm = new OrderManagementForm();
+            orderForm.Show();
+            this.Hide();
         }
 
         private void btnBack_Click(object sender, EventArgs e)
         {
-            // Ενημερώνουμε το σύστημα ότι επιστρέφουμε στο Main Menu
             isNavigatingBack = true;
-
-            // Εμφανίζουμε το Κεντρικό Μενού
             Application.OpenForms["MainMenuForm"]?.Show();
-
-            // Κλείνουμε τη φόρμα του υπαλλήλου
             this.Close();
         }
 
         private void EmployeeForm_FormClosing(object sender, FormClosingEventArgs e)
         {
-            // Αν ΔΕΝ πατήσαμε το Back (δηλαδή πατήσαμε το κόκκινο X)
             if (!isNavigatingBack)
             {
-                // Τερματίζεται οριστικά όλη η εφαρμογή
                 Application.Exit();
             }
         }
