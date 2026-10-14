@@ -38,10 +38,9 @@
             // 
             btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnBack.Location = new Point(593, 1034);
-            btnBack.Margin = new Padding(5);
+            btnBack.Location = new Point(365, 646);
             btnBack.Name = "btnBack";
-            btnBack.Size = new Size(218, 72);
+            btnBack.Size = new Size(134, 45);
             btnBack.TabIndex = 7;
             btnBack.Text = "Back";
             btnBack.UseVisualStyleBackColor = true;
@@ -51,10 +50,9 @@
             // 
             btnOpenRoofManagement.Anchor = AnchorStyles.None;
             btnOpenRoofManagement.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnOpenRoofManagement.Location = new Point(267, 614);
-            btnOpenRoofManagement.Margin = new Padding(5);
+            btnOpenRoofManagement.Location = new Point(154, 384);
             btnOpenRoofManagement.Name = "btnOpenRoofManagement";
-            btnOpenRoofManagement.Size = new Size(357, 61);
+            btnOpenRoofManagement.Size = new Size(230, 38);
             btnOpenRoofManagement.TabIndex = 8;
             btnOpenRoofManagement.Text = "Roof Management";
             btnOpenRoofManagement.UseVisualStyleBackColor = true;
@@ -71,10 +69,9 @@
             // 
             btnReceiveOrder.Anchor = AnchorStyles.None;
             btnReceiveOrder.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnReceiveOrder.Location = new Point(267, 472);
-            btnReceiveOrder.Margin = new Padding(5);
+            btnReceiveOrder.Location = new Point(154, 311);
             btnReceiveOrder.Name = "btnReceiveOrder";
-            btnReceiveOrder.Size = new Size(357, 61);
+            btnReceiveOrder.Size = new Size(230, 39);
             btnReceiveOrder.TabIndex = 9;
             btnReceiveOrder.Text = "Order Management";
             btnReceiveOrder.UseVisualStyleBackColor = true;
@@ -82,16 +79,15 @@
             // 
             // EmployeeForm
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = Properties.Resources.employee;
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(830, 1125);
+            ClientSize = new Size(511, 703);
             Controls.Add(btnReceiveOrder);
             Controls.Add(btnOpenRoofManagement);
             Controls.Add(btnBack);
             DoubleBuffered = true;
-            Margin = new Padding(5);
             Name = "EmployeeForm";
             Text = "Employee ";
             FormClosing += EmployeeForm_FormClosing;

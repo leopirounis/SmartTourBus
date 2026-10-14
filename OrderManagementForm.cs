@@ -1,23 +1,34 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
 using System.Drawing;
-using System.Text;
 using System.Windows.Forms;
 
 namespace SmartTourBus
 {
     public partial class OrderManagementForm : Form
     {
+        private bool isNavigatingBack = false;
+
         public OrderManagementForm()
         {
             InitializeComponent();
+            this.FormClosing += new FormClosingEventHandler(OrderManagementForm_FormClosing);
+
         }
+
 
         private void btnBack_Click(object sender, EventArgs e)
         {
+            isNavigatingBack = true;
+            Application.OpenForms["EmployeeForm"]?.Show();
+            this.Close();
+        }
 
+        private void OrderManagementForm_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            if (!isNavigatingBack)
+            {
+                Application.Exit();
+            }
         }
     }
 }
