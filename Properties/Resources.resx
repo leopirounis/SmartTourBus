@@ -118,47 +118,35 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="athens_dash" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\athens_dash.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="athens_menu" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\athens_meu.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Athens_Tour" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Athens_Tour.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="barcelona_dash" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\barcelona_dash.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="barcelona_menu" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\barcelona_menu.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Barcelona_tour" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Barcelona_tour.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="vacuum_inistialising" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\vacuum_inistialising.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="berlin_dash" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\berlin_dash.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="berlin_menu" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\berlin_menu.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Gemini_Generated_Image_jlpynxjlpynxjlpy" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Gemini_Generated_Image_jlpynxjlpynxjlpy.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Berlin_Tour" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Berlin_Tour.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="item_found" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\item_found - Copy.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="athens_dash" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\athens_dash.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="barcelona_dash" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\barcelona_dash.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="climate_control" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\climate_control.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="deploying_leg" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\deploying_leg.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="employee" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\employee.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="Gemini_Generated_Image_8ynge88ynge88yng" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Gemini_Generated_Image_8ynge88ynge88yng.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="item_found" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\item_found - Copy.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Athens_Tour" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Athens_Tour.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="employee" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\employee.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="passenger-climate" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\passenger-climate.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -169,7 +157,49 @@
   <data name="sensor_report_glass" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\sensor_report_glass.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="vacuum_inistialising" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\vacuum_inistialising.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="barcelona_menu" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\barcelona_menu.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Berlin_Tour" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Berlin_Tour.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Barcelona_tour" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Barcelona_tour.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="berlin_menu" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\berlin_menu.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="athens_menu" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\athens_meu.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="deploying_leg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\deploying_leg.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Bus_seating" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Bus_seating.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="berlin_ticket" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\berlin_ticket.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="barcelona_ticket" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\barcelona_ticket.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="new_barcelona_ticket" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\barcelona_ticket.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="athens_ticket" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Screenshot 2026-10-20 145449.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bus_seat_tablet_morning_sunrise_wallpaper" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\bus_seat_tablet_morning_sunrise_wallpaper.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bus_seat_athens" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\bus_seat_athens.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bus_seat_berlin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\bus_seat_berlin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bus_seat_barcelona" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\bus_seat_barcelona.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>

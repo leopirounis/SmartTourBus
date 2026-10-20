@@ -37,7 +37,7 @@ namespace SmartTourBus
 
         private void btnPassenger_Click(object sender, EventArgs e)
         {
-            PassengerForm passengerWin = new PassengerForm();
+            PassengerForm passengerWin = new PassengerForm(currentTour);
             passengerWin.Show();
             this.Hide();
         }

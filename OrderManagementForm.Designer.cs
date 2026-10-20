@@ -29,34 +29,282 @@
         private void InitializeComponent()
         {
             btnBack = new Button();
+            City_title = new Label();
+            snaks = new Label();
+            refreshments = new Label();
+            snack1 = new Label();
+            snack2 = new Label();
+            snack3 = new Label();
+            snack = new Label();
+            Drinks1 = new Label();
+            refreshments1 = new Label();
+            refreshment2 = new Label();
+            item1 = new CheckBox();
+            checkBox1 = new CheckBox();
+            checkBox2 = new CheckBox();
+            checkBox3 = new CheckBox();
+            checkBox4 = new CheckBox();
+            checkBox5 = new CheckBox();
+            checkBox6 = new CheckBox();
+            Pay_btn = new Button();
             SuspendLayout();
             // 
             // btnBack
             // 
             btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnBack.Location = new Point(574, 486);
+            btnBack.Location = new Point(449, 761);
+            btnBack.Margin = new Padding(5);
             btnBack.Name = "btnBack";
-            btnBack.Size = new Size(134, 45);
+            btnBack.Size = new Size(161, 58);
             btnBack.TabIndex = 9;
             btnBack.Text = "Back";
             btnBack.UseVisualStyleBackColor = true;
             btnBack.Click += btnBack_Click;
             // 
+            // City_title
+            // 
+            City_title.AutoSize = true;
+            City_title.Location = new Point(244, 24);
+            City_title.Name = "City_title";
+            City_title.Size = new Size(106, 32);
+            City_title.TabIndex = 10;
+            City_title.Text = "City_title";
+            // 
+            // snaks
+            // 
+            snaks.AutoSize = true;
+            snaks.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            snaks.ForeColor = Color.MidnightBlue;
+            snaks.Location = new Point(185, 76);
+            snaks.Name = "snaks";
+            snaks.Size = new Size(239, 45);
+            snaks.TabIndex = 11;
+            snaks.Text = "Bites && Snacks";
+            // 
+            // refreshments
+            // 
+            refreshments.AutoSize = true;
+            refreshments.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            refreshments.ForeColor = Color.MidnightBlue;
+            refreshments.Location = new Point(102, 493);
+            refreshments.Name = "refreshments";
+            refreshments.Size = new Size(374, 45);
+            refreshments.TabIndex = 12;
+            refreshments.Text = "Refreshments && Drinks ";
+            refreshments.Click += label1_Click;
+            // 
+            // snack1
+            // 
+            snack1.AutoSize = true;
+            snack1.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            snack1.Location = new Point(196, 147);
+            snack1.Name = "snack1";
+            snack1.Size = new Size(121, 57);
+            snack1.TabIndex = 13;
+            snack1.Text = "label1";
+            // 
+            // snack2
+            // 
+            snack2.AutoSize = true;
+            snack2.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            snack2.Location = new Point(196, 234);
+            snack2.Name = "snack2";
+            snack2.Size = new Size(121, 57);
+            snack2.TabIndex = 14;
+            snack2.Text = "label2";
+            // 
+            // snack3
+            // 
+            snack3.AutoSize = true;
+            snack3.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            snack3.Location = new Point(196, 328);
+            snack3.Name = "snack3";
+            snack3.Size = new Size(121, 57);
+            snack3.TabIndex = 15;
+            snack3.Text = "label3";
+            // 
+            // snack
+            // 
+            snack.AutoSize = true;
+            snack.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            snack.Location = new Point(196, 412);
+            snack.Name = "snack";
+            snack.Size = new Size(121, 57);
+            snack.TabIndex = 16;
+            snack.Text = "label4";
+            // 
+            // Drinks1
+            // 
+            Drinks1.AutoSize = true;
+            Drinks1.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            Drinks1.Location = new Point(196, 546);
+            Drinks1.Name = "Drinks1";
+            Drinks1.Size = new Size(121, 57);
+            Drinks1.TabIndex = 17;
+            Drinks1.Text = "label1";
+            // 
+            // refreshments1
+            // 
+            refreshments1.AutoSize = true;
+            refreshments1.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            refreshments1.Location = new Point(196, 623);
+            refreshments1.Name = "refreshments1";
+            refreshments1.Size = new Size(121, 57);
+            refreshments1.TabIndex = 18;
+            refreshments1.Text = "label1";
+            // 
+            // refreshment2
+            // 
+            refreshment2.AutoSize = true;
+            refreshment2.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            refreshment2.Location = new Point(196, 694);
+            refreshment2.Name = "refreshment2";
+            refreshment2.Size = new Size(121, 57);
+            refreshment2.TabIndex = 19;
+            refreshment2.Text = "label1";
+            // 
+            // item1
+            // 
+            item1.AutoSize = true;
+            item1.BackColor = Color.Transparent;
+            item1.FlatStyle = FlatStyle.System;
+            item1.Location = new Point(374, 166);
+            item1.Name = "item1";
+            item1.Size = new Size(50, 26);
+            item1.TabIndex = 20;
+            item1.UseVisualStyleBackColor = false;
+            // 
+            // checkBox1
+            // 
+            checkBox1.AutoSize = true;
+            checkBox1.BackColor = Color.Transparent;
+            checkBox1.FlatStyle = FlatStyle.System;
+            checkBox1.Location = new Point(374, 253);
+            checkBox1.Name = "checkBox1";
+            checkBox1.Size = new Size(50, 26);
+            checkBox1.TabIndex = 21;
+            checkBox1.UseVisualStyleBackColor = false;
+            // 
+            // checkBox2
+            // 
+            checkBox2.AutoSize = true;
+            checkBox2.BackColor = Color.Transparent;
+            checkBox2.FlatStyle = FlatStyle.System;
+            checkBox2.Location = new Point(374, 347);
+            checkBox2.Name = "checkBox2";
+            checkBox2.Size = new Size(50, 26);
+            checkBox2.TabIndex = 22;
+            checkBox2.UseVisualStyleBackColor = false;
+            // 
+            // checkBox3
+            // 
+            checkBox3.AutoSize = true;
+            checkBox3.BackColor = Color.Transparent;
+            checkBox3.FlatStyle = FlatStyle.System;
+            checkBox3.Location = new Point(374, 431);
+            checkBox3.Name = "checkBox3";
+            checkBox3.Size = new Size(50, 26);
+            checkBox3.TabIndex = 23;
+            checkBox3.UseVisualStyleBackColor = false;
+            // 
+            // checkBox4
+            // 
+            checkBox4.AutoSize = true;
+            checkBox4.BackColor = Color.Transparent;
+            checkBox4.FlatStyle = FlatStyle.System;
+            checkBox4.Location = new Point(374, 565);
+            checkBox4.Name = "checkBox4";
+            checkBox4.Size = new Size(50, 26);
+            checkBox4.TabIndex = 24;
+            checkBox4.UseVisualStyleBackColor = false;
+            // 
+            // checkBox5
+            // 
+            checkBox5.AutoSize = true;
+            checkBox5.BackColor = Color.Transparent;
+            checkBox5.FlatStyle = FlatStyle.System;
+            checkBox5.Location = new Point(374, 623);
+            checkBox5.Name = "checkBox5";
+            checkBox5.Size = new Size(50, 26);
+            checkBox5.TabIndex = 25;
+            checkBox5.UseVisualStyleBackColor = false;
+            // 
+            // checkBox6
+            // 
+            checkBox6.AutoSize = true;
+            checkBox6.BackColor = Color.Transparent;
+            checkBox6.FlatStyle = FlatStyle.System;
+            checkBox6.Location = new Point(374, 713);
+            checkBox6.Name = "checkBox6";
+            checkBox6.Size = new Size(50, 26);
+            checkBox6.TabIndex = 26;
+            checkBox6.UseVisualStyleBackColor = false;
+            // 
+            // Pay_btn
+            // 
+            Pay_btn.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            Pay_btn.BackColor = Color.ForestGreen;
+            Pay_btn.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            Pay_btn.ForeColor = SystemColors.ButtonHighlight;
+            Pay_btn.Location = new Point(102, 772);
+            Pay_btn.Margin = new Padding(5);
+            Pay_btn.Name = "Pay_btn";
+            Pay_btn.Size = new Size(307, 57);
+            Pay_btn.TabIndex = 27;
+            Pay_btn.Text = "Place Order";
+            Pay_btn.UseVisualStyleBackColor = false;
+            // 
             // OrderManagementForm
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(717, 540);
+            ClientSize = new Size(624, 833);
+            Controls.Add(Pay_btn);
+            Controls.Add(checkBox6);
+            Controls.Add(checkBox5);
+            Controls.Add(checkBox4);
+            Controls.Add(checkBox3);
+            Controls.Add(checkBox2);
+            Controls.Add(checkBox1);
+            Controls.Add(item1);
+            Controls.Add(refreshment2);
+            Controls.Add(refreshments1);
+            Controls.Add(Drinks1);
+            Controls.Add(snack);
+            Controls.Add(snack3);
+            Controls.Add(snack2);
+            Controls.Add(snack1);
+            Controls.Add(refreshments);
+            Controls.Add(snaks);
+            Controls.Add(City_title);
             Controls.Add(btnBack);
-            Margin = new Padding(2, 2, 2, 2);
             Name = "OrderManagementForm";
             Text = "Order Management";
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
 
         private Button btnBack;
+        private Label City_title;
+        private Label snaks;
+        private Label refreshments;
+        private Label snack1;
+        private Label snack2;
+        private Label snack3;
+        private Label snack;
+        private Label Drinks1;
+        private Label refreshments1;
+        private Label refreshment2;
+        private CheckBox item1;
+        private CheckBox checkBox1;
+        private CheckBox checkBox2;
+        private CheckBox checkBox3;
+        private CheckBox checkBox4;
+        private CheckBox checkBox5;
+        private CheckBox checkBox6;
+        private Button Pay_btn;
     }
 }

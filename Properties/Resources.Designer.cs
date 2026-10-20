@@ -83,6 +83,16 @@ namespace SmartTourBus.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap athens_ticket {
+            get {
+                object obj = ResourceManager.GetObject("athens_ticket", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Athens_Tour {
             get {
                 object obj = ResourceManager.GetObject("Athens_Tour", resourceCulture);
@@ -106,6 +116,16 @@ namespace SmartTourBus.Properties {
         internal static System.Drawing.Bitmap barcelona_menu {
             get {
                 object obj = ResourceManager.GetObject("barcelona_menu", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap barcelona_ticket {
+            get {
+                object obj = ResourceManager.GetObject("barcelona_ticket", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -143,9 +163,69 @@ namespace SmartTourBus.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap berlin_ticket {
+            get {
+                object obj = ResourceManager.GetObject("berlin_ticket", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Berlin_Tour {
             get {
                 object obj = ResourceManager.GetObject("Berlin_Tour", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap bus_seat_athens {
+            get {
+                object obj = ResourceManager.GetObject("bus_seat_athens", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap bus_seat_barcelona {
+            get {
+                object obj = ResourceManager.GetObject("bus_seat_barcelona", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap bus_seat_berlin {
+            get {
+                object obj = ResourceManager.GetObject("bus_seat_berlin", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap bus_seat_tablet_morning_sunrise_wallpaper {
+            get {
+                object obj = ResourceManager.GetObject("bus_seat_tablet_morning_sunrise_wallpaper", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Bus_seating {
+            get {
+                object obj = ResourceManager.GetObject("Bus_seating", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -193,9 +273,29 @@ namespace SmartTourBus.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Gemini_Generated_Image_jlpynxjlpynxjlpy {
+            get {
+                object obj = ResourceManager.GetObject("Gemini_Generated_Image_jlpynxjlpynxjlpy", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap item_found {
             get {
                 object obj = ResourceManager.GetObject("item_found", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap new_barcelona_ticket {
+            get {
+                object obj = ResourceManager.GetObject("new_barcelona_ticket", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
