@@ -39,7 +39,7 @@
             label5 = new Label();
             label6 = new Label();
             label7 = new Label();
-            item1 = new CheckBox();
+            checkbox0 = new CheckBox();
             checkBox1 = new CheckBox();
             checkBox2 = new CheckBox();
             checkBox3 = new CheckBox();
@@ -63,10 +63,11 @@
             // 
             // City_title
             // 
+            City_title.Anchor = AnchorStyles.None;
             City_title.AutoSize = true;
             City_title.BackColor = Color.Transparent;
             City_title.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            City_title.Location = new Point(36, 9);
+            City_title.Location = new Point(75, 9);
             City_title.Margin = new Padding(2, 0, 2, 0);
             City_title.Name = "City_title";
             City_title.Size = new Size(104, 35);
@@ -75,6 +76,7 @@
             // 
             // snaks
             // 
+            snaks.Anchor = AnchorStyles.None;
             snaks.AutoSize = true;
             snaks.BackColor = Color.Transparent;
             snaks.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
@@ -88,6 +90,7 @@
             // 
             // refreshments
             // 
+            refreshments.Anchor = AnchorStyles.None;
             refreshments.AutoSize = true;
             refreshments.BackColor = Color.Transparent;
             refreshments.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
@@ -102,6 +105,7 @@
             // 
             // label1
             // 
+            label1.Anchor = AnchorStyles.None;
             label1.AutoSize = true;
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe Print", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
@@ -114,6 +118,7 @@
             // 
             // label2
             // 
+            label2.Anchor = AnchorStyles.None;
             label2.AutoSize = true;
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe Print", 9F, FontStyle.Bold);
@@ -126,6 +131,7 @@
             // 
             // label3
             // 
+            label3.Anchor = AnchorStyles.None;
             label3.AutoSize = true;
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Segoe Print", 9F, FontStyle.Bold);
@@ -138,6 +144,7 @@
             // 
             // label4
             // 
+            label4.Anchor = AnchorStyles.None;
             label4.AutoSize = true;
             label4.BackColor = Color.Transparent;
             label4.Font = new Font("Segoe Print", 9F, FontStyle.Bold);
@@ -150,6 +157,7 @@
             // 
             // label5
             // 
+            label5.Anchor = AnchorStyles.None;
             label5.AutoSize = true;
             label5.BackColor = Color.Transparent;
             label5.Font = new Font("Segoe Print", 9F, FontStyle.Bold);
@@ -162,6 +170,7 @@
             // 
             // label6
             // 
+            label6.Anchor = AnchorStyles.None;
             label6.AutoSize = true;
             label6.BackColor = Color.Transparent;
             label6.Font = new Font("Segoe Print", 9F, FontStyle.Bold);
@@ -174,6 +183,7 @@
             // 
             // label7
             // 
+            label7.Anchor = AnchorStyles.None;
             label7.AutoSize = true;
             label7.BackColor = Color.Transparent;
             label7.Font = new Font("Segoe Print", 9F, FontStyle.Bold);
@@ -184,20 +194,22 @@
             label7.TabIndex = 19;
             label7.Text = "label7";
             // 
-            // item1
+            // checkbox0
             // 
-            item1.AutoSize = true;
-            item1.BackColor = Color.Transparent;
-            item1.FlatStyle = FlatStyle.System;
-            item1.Location = new Point(314, 104);
-            item1.Margin = new Padding(2);
-            item1.Name = "item1";
-            item1.Size = new Size(31, 16);
-            item1.TabIndex = 20;
-            item1.UseVisualStyleBackColor = false;
+            checkbox0.Anchor = AnchorStyles.None;
+            checkbox0.AutoSize = true;
+            checkbox0.BackColor = Color.Transparent;
+            checkbox0.FlatStyle = FlatStyle.System;
+            checkbox0.Location = new Point(314, 104);
+            checkbox0.Margin = new Padding(2);
+            checkbox0.Name = "checkbox0";
+            checkbox0.Size = new Size(31, 16);
+            checkbox0.TabIndex = 20;
+            checkbox0.UseVisualStyleBackColor = false;
             // 
             // checkBox1
             // 
+            checkBox1.Anchor = AnchorStyles.None;
             checkBox1.AutoSize = true;
             checkBox1.BackColor = Color.Transparent;
             checkBox1.FlatStyle = FlatStyle.System;
@@ -210,6 +222,7 @@
             // 
             // checkBox2
             // 
+            checkBox2.Anchor = AnchorStyles.None;
             checkBox2.AutoSize = true;
             checkBox2.BackColor = Color.Transparent;
             checkBox2.FlatStyle = FlatStyle.System;
@@ -222,6 +235,7 @@
             // 
             // checkBox3
             // 
+            checkBox3.Anchor = AnchorStyles.None;
             checkBox3.AutoSize = true;
             checkBox3.BackColor = Color.Transparent;
             checkBox3.FlatStyle = FlatStyle.System;
@@ -234,6 +248,7 @@
             // 
             // checkBox4
             // 
+            checkBox4.Anchor = AnchorStyles.None;
             checkBox4.AutoSize = true;
             checkBox4.BackColor = Color.Transparent;
             checkBox4.FlatStyle = FlatStyle.System;
@@ -246,6 +261,7 @@
             // 
             // checkBox5
             // 
+            checkBox5.Anchor = AnchorStyles.None;
             checkBox5.AutoSize = true;
             checkBox5.BackColor = Color.Transparent;
             checkBox5.FlatStyle = FlatStyle.System;
@@ -258,6 +274,7 @@
             // 
             // checkBox6
             // 
+            checkBox6.Anchor = AnchorStyles.None;
             checkBox6.AutoSize = true;
             checkBox6.BackColor = Color.Transparent;
             checkBox6.FlatStyle = FlatStyle.System;
@@ -278,7 +295,6 @@
             Pay_btn.Name = "Pay_btn";
             Pay_btn.Size = new Size(181, 48);
             Pay_btn.TabIndex = 27;
-            Pay_btn.Text = "Place Order";
             Pay_btn.UseVisualStyleBackColor = false;
             Pay_btn.Click += Pay_btn_Click;
             // 
@@ -296,7 +312,7 @@
             Controls.Add(checkBox3);
             Controls.Add(checkBox2);
             Controls.Add(checkBox1);
-            Controls.Add(item1);
+            Controls.Add(checkbox0);
             Controls.Add(label7);
             Controls.Add(label6);
             Controls.Add(label5);
@@ -329,7 +345,7 @@
         private Label label5;
         private Label label6;
         private Label label7;
-        private CheckBox item1;
+        private CheckBox checkbox0;
         private CheckBox checkBox1;
         private CheckBox checkBox2;
         private CheckBox checkBox3;
