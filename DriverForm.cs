@@ -11,9 +11,11 @@ namespace SmartTourBus
     public partial class DriverForm : Form
     {
         private bool isNavigatingBack = false;
+        private string cityTour;
         public DriverForm(string cityTour)
         {
             InitializeComponent();
+            this.cityTour = cityTour;
 
             // Επιλογή της σωστής εικόνας από τα Resources με βάση το cityTour
             if (cityTour == "Athens Tour")
@@ -90,7 +92,10 @@ namespace SmartTourBus
 
         private void btnDriverOrder_Click(object sender, EventArgs e)
         {
-            OrderManagementForm orderForm = new OrderManagementForm(this);
+            // Υποθέτουμε ότι η μεταβλητή cityTour περιέχει "Athens Tour", "Barcelona Tour" ή "Berlin Tour"
+            string city = this.cityTour; // ή π.χ. "Barcelona Tour" ανάλογα με την επιλογή του χρήστη
+
+            OrderManagementForm orderForm = new OrderManagementForm(this, city);
             orderForm.Show();
             this.Hide();
 
