@@ -12,11 +12,12 @@ namespace SmartTourBus
     {
         private bool isNavigatingBack = false;
         private string selectedCity;
+        private string selectedsight;
         public Explore_Form(string city)
         {
             InitializeComponent();
             this.selectedCity = city;
-           if(city == "Athens Tour")
+            if (city == "Athens Tour")
             {
                 panel1.BackgroundImage = Properties.Resources.athens_explore1;
                 panel3.BackgroundImage = Properties.Resources.athens_explore2;
@@ -54,9 +55,81 @@ namespace SmartTourBus
         {
             isNavigatingBack = true;
             Application.OpenForms["Passenger_Menu"]?.Show();
-           this.Close();
+            this.Close();
         }
 
-        
+        private void button2_Click(object sender, EventArgs e)
+        {
+            if (selectedCity == "Athens Tour")
+            {
+                selectedsight = "Acropolis";
+            }
+            else if (selectedCity == "Berlin Tour")
+            {
+                selectedsight = "Brandenburg_gt";
+            }
+            else if (selectedCity == "Barcelona Tour")
+            {
+                selectedsight = "La Rambla";
+            }
+
+            Locations_info form = new Locations_info(selectedCity, selectedsight);
+            form.Show();
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            if (selectedCity == "Athens Tour")
+            {
+                selectedsight = "Agora";
+            }
+            else if (selectedCity == "Berlin Tour")
+            {
+                selectedsight = "TV Tower";
+            }
+            else if (selectedCity == "Barcelona Tour")
+            {
+                selectedsight = "Paca Catalunya";
+            }
+            Locations_info form = new Locations_info(selectedCity, selectedsight);
+            form.Show();
+
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            if (selectedCity == "Athens Tour")
+            {
+                selectedsight = "Museum";
+            }
+            else if (selectedCity == "Berlin Tour")
+            {
+                selectedsight = "Museum Island";
+            }
+            else if (selectedCity == "Barcelona Tour")
+            {
+                selectedsight = "Casa Batllo";
+            }
+            Locations_info form = new Locations_info(selectedCity, selectedsight);
+            form.Show();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            if (selectedCity == "Athens Tour")
+            {
+                selectedsight = "Olympian Zeus";
+            }
+            else if (selectedCity == "Berlin Tour")
+            {
+                selectedsight = "Reichstag";
+            }
+            else if (selectedCity == "Barcelona Tour")
+            {
+                selectedsight = "Cathedral";
+            }
+            Locations_info form = new Locations_info(selectedCity, selectedsight);
+            form.Show();
+        }
     }
 }

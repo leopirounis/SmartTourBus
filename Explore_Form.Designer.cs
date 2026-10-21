@@ -81,6 +81,7 @@
             button2.Size = new Size(67, 55);
             button2.TabIndex = 12;
             button2.UseVisualStyleBackColor = true;
+            button2.Click += button2_Click;
             // 
             // panel3
             // 
@@ -105,6 +106,7 @@
             button1.Size = new Size(82, 57);
             button1.TabIndex = 12;
             button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
             // 
             // panel5
             // 
@@ -129,6 +131,7 @@
             button4.Size = new Size(79, 55);
             button4.TabIndex = 12;
             button4.UseVisualStyleBackColor = true;
+            button4.Click += button4_Click;
             // 
             // button3
             // 
@@ -140,6 +143,7 @@
             button3.Size = new Size(67, 59);
             button3.TabIndex = 12;
             button3.UseVisualStyleBackColor = true;
+            button3.Click += button3_Click;
             // 
             // panel4
             // 

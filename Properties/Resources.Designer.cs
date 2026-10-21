@@ -223,6 +223,16 @@ namespace SmartTourBus.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap bare_tablet {
+            get {
+                object obj = ResourceManager.GetObject("bare_tablet", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap berlin_dash {
             get {
                 object obj = ResourceManager.GetObject("berlin_dash", resourceCulture);
