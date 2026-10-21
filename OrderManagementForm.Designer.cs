@@ -53,9 +53,9 @@
             // 
             btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnBack.Location = new Point(289, 490);
+            btnBack.Location = new Point(284, 495);
             btnBack.Name = "btnBack";
-            btnBack.Size = new Size(108, 48);
+            btnBack.Size = new Size(113, 43);
             btnBack.TabIndex = 9;
             btnBack.Text = "Back";
             btnBack.UseVisualStyleBackColor = true;
@@ -291,10 +291,12 @@
             Pay_btn.BackColor = Color.ForestGreen;
             Pay_btn.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
             Pay_btn.ForeColor = SystemColors.ButtonHighlight;
-            Pay_btn.Location = new Point(102, 490);
+            Pay_btn.ImageAlign = ContentAlignment.MiddleLeft;
+            Pay_btn.Location = new Point(89, 495);
             Pay_btn.Name = "Pay_btn";
-            Pay_btn.Size = new Size(181, 48);
+            Pay_btn.Size = new Size(189, 43);
             Pay_btn.TabIndex = 27;
+            Pay_btn.TextAlign = ContentAlignment.MiddleLeft;
             Pay_btn.UseVisualStyleBackColor = false;
             Pay_btn.Click += Pay_btn_Click;
             // 

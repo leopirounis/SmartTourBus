@@ -118,7 +118,7 @@
             Controls.Add(lblStatus);
             Controls.Add(progressBarVacuum);
             Name = "AIVacuumForm";
-            Text = "AIVacuumForm";
+            Text = "AI Vacuum";
             Load += AIVacuumForm_Load;
             titlePanel.ResumeLayout(false);
             ResumeLayout(false);

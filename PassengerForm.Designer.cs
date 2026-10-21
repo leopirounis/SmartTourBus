@@ -43,10 +43,9 @@
             title.BorderStyle = BorderStyle.FixedSingle;
             title.Font = new Font("Segoe UI", 19.875F, FontStyle.Bold, GraphicsUnit.Point, 0);
             title.ForeColor = Color.MidnightBlue;
-            title.Location = new Point(-6, 4);
-            title.Margin = new Padding(5, 0, 5, 0);
+            title.Location = new Point(-4, 2);
             title.Name = "title";
-            title.Size = new Size(1312, 116);
+            title.Size = new Size(808, 73);
             title.TabIndex = 9;
             title.Text = "Please select your seat!";
             title.TextAlign = ContentAlignment.MiddleCenter;
@@ -57,10 +56,9 @@
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI Semilight", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.SlateGray;
-            label1.Location = new Point(227, 120);
-            label1.Margin = new Padding(5, 0, 5, 0);
+            label1.Location = new Point(140, 75);
             label1.Name = "label1";
-            label1.Size = new Size(797, 57);
+            label1.Size = new Size(490, 36);
             label1.TabIndex = 10;
             label1.Text = "*Tap on any available seat to choose it";
             label1.TextAlign = ContentAlignment.MiddleCenter;
@@ -70,9 +68,10 @@
             pictureBox1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             pictureBox1.BorderStyle = BorderStyle.Fixed3D;
             pictureBox1.Image = Properties.Resources.Bus_seating;
-            pictureBox1.Location = new Point(170, 180);
+            pictureBox1.Location = new Point(105, 112);
+            pictureBox1.Margin = new Padding(2, 2, 2, 2);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(974, 433);
+            pictureBox1.Size = new Size(601, 272);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox1.TabIndex = 11;
             pictureBox1.TabStop = false;
@@ -83,10 +82,9 @@
             // 
             btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnBack.Location = new Point(1047, 634);
-            btnBack.Margin = new Padding(5);
+            btnBack.Location = new Point(644, 396);
             btnBack.Name = "btnBack";
-            btnBack.Size = new Size(218, 72);
+            btnBack.Size = new Size(134, 45);
             btnBack.TabIndex = 12;
             btnBack.Text = "Back";
             btnBack.UseVisualStyleBackColor = true;
@@ -96,10 +94,9 @@
             // 
             button1.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             button1.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.Location = new Point(752, 634);
-            button1.Margin = new Padding(5);
+            button1.Location = new Point(463, 396);
             button1.Name = "button1";
-            button1.Size = new Size(255, 72);
+            button1.Size = new Size(157, 45);
             button1.TabIndex = 13;
             button1.Text = "Confirm Seat";
             button1.UseVisualStyleBackColor = true;
@@ -107,18 +104,17 @@
             // 
             // PassengerForm
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Snow;
-            ClientSize = new Size(1300, 720);
+            ClientSize = new Size(800, 450);
             Controls.Add(button1);
             Controls.Add(btnBack);
             Controls.Add(pictureBox1);
             Controls.Add(label1);
             Controls.Add(title);
-            Margin = new Padding(5);
             Name = "PassengerForm";
-            Text = "PassengerForm";
+            Text = "Ticket";
             FormClosing += PassengerForm_FormClosing;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
