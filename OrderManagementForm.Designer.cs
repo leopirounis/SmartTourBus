@@ -53,7 +53,7 @@
             // 
             btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnBack.Location = new Point(449, 761);
+            btnBack.Location = new Point(470, 793);
             btnBack.Margin = new Padding(5);
             btnBack.Name = "btnBack";
             btnBack.Size = new Size(161, 58);
@@ -247,7 +247,7 @@
             Pay_btn.BackColor = Color.ForestGreen;
             Pay_btn.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
             Pay_btn.ForeColor = SystemColors.ButtonHighlight;
-            Pay_btn.Location = new Point(102, 772);
+            Pay_btn.Location = new Point(123, 804);
             Pay_btn.Margin = new Padding(5);
             Pay_btn.Name = "Pay_btn";
             Pay_btn.Size = new Size(307, 57);
@@ -259,7 +259,9 @@
             // 
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(624, 833);
+            BackgroundImage = Properties.Resources.Menu_Background;
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(645, 865);
             Controls.Add(Pay_btn);
             Controls.Add(checkBox6);
             Controls.Add(checkBox5);
@@ -280,7 +282,7 @@
             Controls.Add(City_title);
             Controls.Add(btnBack);
             Name = "OrderManagementForm";
-            Text = "Order Management";
+            Text = "Order ";
             ResumeLayout(false);
             PerformLayout();
         }

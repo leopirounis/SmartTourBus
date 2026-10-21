@@ -112,6 +112,7 @@
             buttonpassOrder.TabIndex = 10;
             buttonpassOrder.Text = "Eat && Drink";
             buttonpassOrder.UseVisualStyleBackColor = true;
+            buttonpassOrder.Click += buttonpassOrder_Click;
             // 
             // Passenger_Menu
             // 

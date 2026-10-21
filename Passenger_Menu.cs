@@ -82,6 +82,13 @@ namespace SmartTourBus
             explore.Show();
             this.Hide();
         }
+
+        private void buttonpassOrder_Click(object sender, EventArgs e)
+        {
+            OrderManagementForm orderForm = new OrderManagementForm();
+            orderForm.Show();
+            this.Hide();
+        }
     }
 
 

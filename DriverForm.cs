@@ -33,7 +33,7 @@ namespace SmartTourBus
             this.BackgroundImageLayout = ImageLayout.Stretch;
         }
 
-   
+
 
 
         private void DriverForm_FormClosing(object sender, FormClosingEventArgs e)
@@ -86,6 +86,14 @@ namespace SmartTourBus
 
             // Κλείνουμε το ταμπλό του οδηγού
             this.Close();
+        }
+
+        private void btnDriverOrder_Click(object sender, EventArgs e)
+        {
+            OrderManagementForm orderForm = new OrderManagementForm();
+            orderForm.Show();
+            this.Hide();
+
         }
     }
 }

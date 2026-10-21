@@ -114,6 +114,7 @@
             btnDriverOrder.TabIndex = 4;
             btnDriverOrder.Text = "Order";
             btnDriverOrder.UseVisualStyleBackColor = true;
+            btnDriverOrder.Click += btnDriverOrder_Click;
             // 
             // btnBack
             // 
