@@ -90,7 +90,7 @@ namespace SmartTourBus
 
         private void btnDriverOrder_Click(object sender, EventArgs e)
         {
-            OrderManagementForm orderForm = new OrderManagementForm();
+            OrderManagementForm orderForm = new OrderManagementForm(this);
             orderForm.Show();
             this.Hide();
 

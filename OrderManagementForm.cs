@@ -7,19 +7,35 @@ namespace SmartTourBus
     public partial class OrderManagementForm : Form
     {
         private bool isNavigatingBack = false;
+        private Form previousForm; // Αποθηκεύει τη φόρμα που άνοιξε τις παραγγελίες
 
+        // Constructor χωρίς παράμετρο 
         public OrderManagementForm()
         {
             InitializeComponent();
             this.FormClosing += new FormClosingEventHandler(OrderManagementForm_FormClosing);
-
         }
 
+        // Overloaded Constructor που δέχεται την προηγούμενη φόρμα
+        public OrderManagementForm(Form callingForm) : this()
+        {
+            this.previousForm = callingForm;
+        }
 
         private void btnBack_Click(object sender, EventArgs e)
         {
             isNavigatingBack = true;
-            Application.OpenForms["EmployeeForm"]?.Show();
+
+            // Επιστροφή στην προηγούμενη φόρμα αν υπάρχει, αλλιώς στο MainMenuForm
+            if (previousForm != null && !previousForm.IsDisposed)
+            {
+                previousForm.Show();
+            }
+            else
+            {
+                Application.OpenForms["MainMenuForm"]?.Show();
+            }
+
             this.Close();
         }
 
