@@ -13,7 +13,7 @@ namespace SmartTourBus
         public OrderManagementForm()
         {
             InitializeComponent();
-            this.FormClosing += new FormClosingEventHandler(OrderManagementForm_FormClosing);
+            this.FormClosing += new FormClosingEventHandler(OrderManagementForm_FormClosing_1);
         }
 
         // Overloaded Constructor που δέχεται την προηγούμενη φόρμα
@@ -39,17 +39,17 @@ namespace SmartTourBus
             this.Close();
         }
 
-        private void OrderManagementForm_FormClosing(object sender, FormClosingEventArgs e)
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void OrderManagementForm_FormClosing_1(object sender, FormClosingEventArgs e)
         {
             if (!isNavigatingBack)
             {
                 Application.Exit();
             }
-        }
-
-        private void label1_Click(object sender, EventArgs e)
-        {
-
         }
     }
 }

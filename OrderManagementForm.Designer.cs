@@ -299,6 +299,7 @@
             Margin = new Padding(2, 2, 2, 2);
             Name = "OrderManagementForm";
             Text = "Order ";
+            FormClosing += OrderManagementForm_FormClosing_1;
             ResumeLayout(false);
             PerformLayout();
         }
