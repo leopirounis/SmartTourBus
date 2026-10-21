@@ -26,13 +26,6 @@ namespace SmartTourBus
             this.Hide();
         }
 
-        // Κουμπί για αποδοχή παραγγελιών από καφετέριες
-        private void btnReceiveOrder_Click(object sender, EventArgs e)
-        {
-            OrderManagementForm orderForm = new OrderManagementForm();
-            orderForm.Show();
-            this.Hide();
-        }
 
         private void btnBack_Click(object sender, EventArgs e)
         {

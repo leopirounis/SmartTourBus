@@ -32,13 +32,13 @@
             City_title = new Label();
             snaks = new Label();
             refreshments = new Label();
-            snack1 = new Label();
-            snack2 = new Label();
-            snack3 = new Label();
-            snack = new Label();
-            Drinks1 = new Label();
-            refreshments1 = new Label();
-            refreshment2 = new Label();
+            label1 = new Label();
+            label2 = new Label();
+            label3 = new Label();
+            label4 = new Label();
+            label5 = new Label();
+            label6 = new Label();
+            label7 = new Label();
             item1 = new CheckBox();
             checkBox1 = new CheckBox();
             checkBox2 = new CheckBox();
@@ -64,16 +64,19 @@
             // City_title
             // 
             City_title.AutoSize = true;
-            City_title.Location = new Point(150, 15);
+            City_title.BackColor = Color.Transparent;
+            City_title.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            City_title.Location = new Point(36, 9);
             City_title.Margin = new Padding(2, 0, 2, 0);
             City_title.Name = "City_title";
-            City_title.Size = new Size(66, 20);
+            City_title.Size = new Size(104, 35);
             City_title.TabIndex = 10;
             City_title.Text = "City_title";
             // 
             // snaks
             // 
             snaks.AutoSize = true;
+            snaks.BackColor = Color.Transparent;
             snaks.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             snaks.ForeColor = Color.MidnightBlue;
             snaks.Location = new Point(114, 48);
@@ -86,6 +89,7 @@
             // refreshments
             // 
             refreshments.AutoSize = true;
+            refreshments.BackColor = Color.Transparent;
             refreshments.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             refreshments.ForeColor = Color.MidnightBlue;
             refreshments.Location = new Point(63, 308);
@@ -96,90 +100,97 @@
             refreshments.Text = "Refreshments && Drinks ";
             refreshments.Click += label1_Click;
             // 
-            // snack1
+            // label1
             // 
-            snack1.AutoSize = true;
-            snack1.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            snack1.Location = new Point(121, 92);
-            snack1.Margin = new Padding(2, 0, 2, 0);
-            snack1.Name = "snack1";
-            snack1.Size = new Size(76, 35);
-            snack1.TabIndex = 13;
-            snack1.Text = "label1";
+            label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
+            label1.Font = new Font("Segoe Print", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Location = new Point(63, 104);
+            label1.Margin = new Padding(2, 0, 2, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(57, 26);
+            label1.TabIndex = 13;
+            label1.Text = "label1";
             // 
-            // snack2
+            // label2
             // 
-            snack2.AutoSize = true;
-            snack2.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            snack2.Location = new Point(121, 146);
-            snack2.Margin = new Padding(2, 0, 2, 0);
-            snack2.Name = "snack2";
-            snack2.Size = new Size(76, 35);
-            snack2.TabIndex = 14;
-            snack2.Text = "label2";
+            label2.AutoSize = true;
+            label2.BackColor = Color.Transparent;
+            label2.Font = new Font("Segoe Print", 9F, FontStyle.Bold);
+            label2.Location = new Point(63, 158);
+            label2.Margin = new Padding(2, 0, 2, 0);
+            label2.Name = "label2";
+            label2.Size = new Size(57, 26);
+            label2.TabIndex = 14;
+            label2.Text = "label2";
             // 
-            // snack3
+            // label3
             // 
-            snack3.AutoSize = true;
-            snack3.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            snack3.Location = new Point(121, 205);
-            snack3.Margin = new Padding(2, 0, 2, 0);
-            snack3.Name = "snack3";
-            snack3.Size = new Size(76, 35);
-            snack3.TabIndex = 15;
-            snack3.Text = "label3";
+            label3.AutoSize = true;
+            label3.BackColor = Color.Transparent;
+            label3.Font = new Font("Segoe Print", 9F, FontStyle.Bold);
+            label3.Location = new Point(63, 205);
+            label3.Margin = new Padding(2, 0, 2, 0);
+            label3.Name = "label3";
+            label3.Size = new Size(57, 26);
+            label3.TabIndex = 15;
+            label3.Text = "label3";
             // 
-            // snack
+            // label4
             // 
-            snack.AutoSize = true;
-            snack.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            snack.Location = new Point(121, 258);
-            snack.Margin = new Padding(2, 0, 2, 0);
-            snack.Name = "snack";
-            snack.Size = new Size(76, 35);
-            snack.TabIndex = 16;
-            snack.Text = "label4";
+            label4.AutoSize = true;
+            label4.BackColor = Color.Transparent;
+            label4.Font = new Font("Segoe Print", 9F, FontStyle.Bold);
+            label4.Location = new Point(63, 257);
+            label4.Margin = new Padding(2, 0, 2, 0);
+            label4.Name = "label4";
+            label4.Size = new Size(57, 26);
+            label4.TabIndex = 16;
+            label4.Text = "label4";
             // 
-            // Drinks1
+            // label5
             // 
-            Drinks1.AutoSize = true;
-            Drinks1.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            Drinks1.Location = new Point(121, 341);
-            Drinks1.Margin = new Padding(2, 0, 2, 0);
-            Drinks1.Name = "Drinks1";
-            Drinks1.Size = new Size(76, 35);
-            Drinks1.TabIndex = 17;
-            Drinks1.Text = "label1";
+            label5.AutoSize = true;
+            label5.BackColor = Color.Transparent;
+            label5.Font = new Font("Segoe Print", 9F, FontStyle.Bold);
+            label5.Location = new Point(63, 348);
+            label5.Margin = new Padding(2, 0, 2, 0);
+            label5.Name = "label5";
+            label5.Size = new Size(57, 26);
+            label5.TabIndex = 17;
+            label5.Text = "label5";
             // 
-            // refreshments1
+            // label6
             // 
-            refreshments1.AutoSize = true;
-            refreshments1.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            refreshments1.Location = new Point(121, 389);
-            refreshments1.Margin = new Padding(2, 0, 2, 0);
-            refreshments1.Name = "refreshments1";
-            refreshments1.Size = new Size(76, 35);
-            refreshments1.TabIndex = 18;
-            refreshments1.Text = "label1";
+            label6.AutoSize = true;
+            label6.BackColor = Color.Transparent;
+            label6.Font = new Font("Segoe Print", 9F, FontStyle.Bold);
+            label6.Location = new Point(63, 392);
+            label6.Margin = new Padding(2, 0, 2, 0);
+            label6.Name = "label6";
+            label6.Size = new Size(57, 26);
+            label6.TabIndex = 18;
+            label6.Text = "label6";
             // 
-            // refreshment2
+            // label7
             // 
-            refreshment2.AutoSize = true;
-            refreshment2.Font = new Font("Segoe Print", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            refreshment2.Location = new Point(121, 434);
-            refreshment2.Margin = new Padding(2, 0, 2, 0);
-            refreshment2.Name = "refreshment2";
-            refreshment2.Size = new Size(76, 35);
-            refreshment2.TabIndex = 19;
-            refreshment2.Text = "label1";
+            label7.AutoSize = true;
+            label7.BackColor = Color.Transparent;
+            label7.Font = new Font("Segoe Print", 9F, FontStyle.Bold);
+            label7.Location = new Point(63, 435);
+            label7.Margin = new Padding(2, 0, 2, 0);
+            label7.Name = "label7";
+            label7.Size = new Size(57, 26);
+            label7.TabIndex = 19;
+            label7.Text = "label7";
             // 
             // item1
             // 
             item1.AutoSize = true;
             item1.BackColor = Color.Transparent;
             item1.FlatStyle = FlatStyle.System;
-            item1.Location = new Point(230, 104);
-            item1.Margin = new Padding(2, 2, 2, 2);
+            item1.Location = new Point(314, 104);
+            item1.Margin = new Padding(2);
             item1.Name = "item1";
             item1.Size = new Size(31, 16);
             item1.TabIndex = 20;
@@ -190,8 +201,8 @@
             checkBox1.AutoSize = true;
             checkBox1.BackColor = Color.Transparent;
             checkBox1.FlatStyle = FlatStyle.System;
-            checkBox1.Location = new Point(230, 158);
-            checkBox1.Margin = new Padding(2, 2, 2, 2);
+            checkBox1.Location = new Point(314, 158);
+            checkBox1.Margin = new Padding(2);
             checkBox1.Name = "checkBox1";
             checkBox1.Size = new Size(31, 16);
             checkBox1.TabIndex = 21;
@@ -202,8 +213,8 @@
             checkBox2.AutoSize = true;
             checkBox2.BackColor = Color.Transparent;
             checkBox2.FlatStyle = FlatStyle.System;
-            checkBox2.Location = new Point(230, 217);
-            checkBox2.Margin = new Padding(2, 2, 2, 2);
+            checkBox2.Location = new Point(314, 205);
+            checkBox2.Margin = new Padding(2);
             checkBox2.Name = "checkBox2";
             checkBox2.Size = new Size(31, 16);
             checkBox2.TabIndex = 22;
@@ -214,8 +225,8 @@
             checkBox3.AutoSize = true;
             checkBox3.BackColor = Color.Transparent;
             checkBox3.FlatStyle = FlatStyle.System;
-            checkBox3.Location = new Point(230, 269);
-            checkBox3.Margin = new Padding(2, 2, 2, 2);
+            checkBox3.Location = new Point(314, 257);
+            checkBox3.Margin = new Padding(2);
             checkBox3.Name = "checkBox3";
             checkBox3.Size = new Size(31, 16);
             checkBox3.TabIndex = 23;
@@ -226,8 +237,8 @@
             checkBox4.AutoSize = true;
             checkBox4.BackColor = Color.Transparent;
             checkBox4.FlatStyle = FlatStyle.System;
-            checkBox4.Location = new Point(230, 353);
-            checkBox4.Margin = new Padding(2, 2, 2, 2);
+            checkBox4.Location = new Point(314, 348);
+            checkBox4.Margin = new Padding(2);
             checkBox4.Name = "checkBox4";
             checkBox4.Size = new Size(31, 16);
             checkBox4.TabIndex = 24;
@@ -238,8 +249,8 @@
             checkBox5.AutoSize = true;
             checkBox5.BackColor = Color.Transparent;
             checkBox5.FlatStyle = FlatStyle.System;
-            checkBox5.Location = new Point(230, 389);
-            checkBox5.Margin = new Padding(2, 2, 2, 2);
+            checkBox5.Location = new Point(314, 392);
+            checkBox5.Margin = new Padding(2);
             checkBox5.Name = "checkBox5";
             checkBox5.Size = new Size(31, 16);
             checkBox5.TabIndex = 25;
@@ -250,8 +261,8 @@
             checkBox6.AutoSize = true;
             checkBox6.BackColor = Color.Transparent;
             checkBox6.FlatStyle = FlatStyle.System;
-            checkBox6.Location = new Point(230, 446);
-            checkBox6.Margin = new Padding(2, 2, 2, 2);
+            checkBox6.Location = new Point(314, 435);
+            checkBox6.Margin = new Padding(2);
             checkBox6.Name = "checkBox6";
             checkBox6.Size = new Size(31, 16);
             checkBox6.TabIndex = 26;
@@ -269,6 +280,7 @@
             Pay_btn.TabIndex = 27;
             Pay_btn.Text = "Place Order";
             Pay_btn.UseVisualStyleBackColor = false;
+            Pay_btn.Click += Pay_btn_Click;
             // 
             // OrderManagementForm
             // 
@@ -285,18 +297,18 @@
             Controls.Add(checkBox2);
             Controls.Add(checkBox1);
             Controls.Add(item1);
-            Controls.Add(refreshment2);
-            Controls.Add(refreshments1);
-            Controls.Add(Drinks1);
-            Controls.Add(snack);
-            Controls.Add(snack3);
-            Controls.Add(snack2);
-            Controls.Add(snack1);
+            Controls.Add(label7);
+            Controls.Add(label6);
+            Controls.Add(label5);
+            Controls.Add(label4);
+            Controls.Add(label3);
+            Controls.Add(label2);
+            Controls.Add(label1);
             Controls.Add(refreshments);
             Controls.Add(snaks);
             Controls.Add(City_title);
             Controls.Add(btnBack);
-            Margin = new Padding(2, 2, 2, 2);
+            Margin = new Padding(2);
             Name = "OrderManagementForm";
             Text = "Order ";
             FormClosing += OrderManagementForm_FormClosing_1;
@@ -310,13 +322,13 @@
         private Label City_title;
         private Label snaks;
         private Label refreshments;
-        private Label snack1;
-        private Label snack2;
-        private Label snack3;
-        private Label snack;
-        private Label Drinks1;
-        private Label refreshments1;
-        private Label refreshment2;
+        private Label label1;
+        private Label label2;
+        private Label label3;
+        private Label label4;
+        private Label label5;
+        private Label label6;
+        private Label label7;
         private CheckBox item1;
         private CheckBox checkBox1;
         private CheckBox checkBox2;
