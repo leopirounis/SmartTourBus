@@ -72,13 +72,13 @@ namespace SmartTourBus
             // Εμφανίζουμε το Κεντρικό Μενού
             Application.OpenForms["MainMenuForm"]?.Show();
 
-            // Κλείνουμε το ταμπλό του οδηγού
+            
             this.Close();
         }
 
         private void buttonLearnMore_Click(object sender, EventArgs e)
         {
-            Explore_Form explore = new Explore_Form();
+            Explore_Form explore = new Explore_Form(tourCity);
             explore.Show();
             this.Hide();
         }
