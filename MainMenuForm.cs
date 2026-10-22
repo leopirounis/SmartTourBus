@@ -19,7 +19,7 @@ namespace SmartTourBus
         {
             InitializeComponent();
             currentTour = tour;
-            this.Text = "Κύριο Μενού - " + currentTour;
+            this.Text = "Main Menu - " + currentTour;
             if (currentTour == "Athens Tour")
             {
                 this.BackgroundImage = Properties.Resources.Athens_Tour;
@@ -53,7 +53,7 @@ namespace SmartTourBus
 
         private void btnEmployee_Click(object sender, EventArgs e)
         {
-            EmployeeForm employeeWin = new EmployeeForm();
+            EmployeeForm employeeWin = new EmployeeForm(currentTour);
             employeeWin.Show();
             this.Hide();
         }
