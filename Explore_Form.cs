@@ -60,75 +60,29 @@ namespace SmartTourBus
 
         private void button2_Click(object sender, EventArgs e)
         {
-            if (selectedCity == "Athens Tour")
-            {
-                selectedsight = "Acropolis";
-            }
-            else if (selectedCity == "Berlin Tour")
-            {
-                selectedsight = "Brandenburg_gt";
-            }
-            else if (selectedCity == "Barcelona Tour")
-            {
-                selectedsight = "La Rambla";
-            }
-
-            Locations_info form = new Locations_info(selectedCity, selectedsight);
+ 
+            Locations_info form = new Locations_info(selectedCity,0);
             form.Show();
         }
 
         private void button4_Click(object sender, EventArgs e)
         {
-            if (selectedCity == "Athens Tour")
-            {
-                selectedsight = "Agora";
-            }
-            else if (selectedCity == "Berlin Tour")
-            {
-                selectedsight = "TV Tower";
-            }
-            else if (selectedCity == "Barcelona Tour")
-            {
-                selectedsight = "Paca Catalunya";
-            }
-            Locations_info form = new Locations_info(selectedCity, selectedsight);
+         
+            Locations_info form = new Locations_info(selectedCity,1);
             form.Show();
 
         }
 
         private void button3_Click(object sender, EventArgs e)
         {
-            if (selectedCity == "Athens Tour")
-            {
-                selectedsight = "Museum";
-            }
-            else if (selectedCity == "Berlin Tour")
-            {
-                selectedsight = "Museum Island";
-            }
-            else if (selectedCity == "Barcelona Tour")
-            {
-                selectedsight = "Casa Batllo";
-            }
-            Locations_info form = new Locations_info(selectedCity, selectedsight);
+          
+            Locations_info form = new Locations_info(selectedCity, 2);
             form.Show();
         }
 
         private void button1_Click(object sender, EventArgs e)
         {
-            if (selectedCity == "Athens Tour")
-            {
-                selectedsight = "Olympian Zeus";
-            }
-            else if (selectedCity == "Berlin Tour")
-            {
-                selectedsight = "Reichstag";
-            }
-            else if (selectedCity == "Barcelona Tour")
-            {
-                selectedsight = "Cathedral";
-            }
-            Locations_info form = new Locations_info(selectedCity, selectedsight);
+            Locations_info form = new Locations_info(selectedCity, 3);
             form.Show();
         }
     }
