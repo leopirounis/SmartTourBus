@@ -29,33 +29,56 @@
         private void InitializeComponent()
         {
             panel1 = new Panel();
+            btnBack = new Button();
             tabControl1 = new TabControl();
             tabPage1 = new TabPage();
+            Map_Viewer1 = new Microsoft.Web.WebView2.WinForms.WebView2();
             textBox1 = new TextBox();
             tabPage2 = new TabPage();
+            mapViewer2 = new Microsoft.Web.WebView2.WinForms.WebView2();
             textBox2 = new TextBox();
             tabPage3 = new TabPage();
+            mapViewr3 = new Microsoft.Web.WebView2.WinForms.WebView2();
             textBox3 = new TextBox();
             tabPage4 = new TabPage();
+            mapViewer4 = new Microsoft.Web.WebView2.WinForms.WebView2();
             textBox4 = new TextBox();
             panel1.SuspendLayout();
             tabControl1.SuspendLayout();
             tabPage1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)Map_Viewer1).BeginInit();
             tabPage2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)mapViewer2).BeginInit();
             tabPage3.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)mapViewr3).BeginInit();
             tabPage4.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)mapViewer4).BeginInit();
             SuspendLayout();
             // 
             // panel1
             // 
             panel1.BackgroundImage = Properties.Resources.bare_tablet;
             panel1.BackgroundImageLayout = ImageLayout.Stretch;
+            panel1.Controls.Add(btnBack);
             panel1.Controls.Add(tabControl1);
             panel1.Dock = DockStyle.Fill;
             panel1.Location = new Point(0, 0);
             panel1.Name = "panel1";
-            panel1.Size = new Size(894, 501);
+            panel1.Size = new Size(900, 501);
             panel1.TabIndex = 0;
+            // 
+            // btnBack
+            // 
+            btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnBack.Location = new Point(656, 403);
+            btnBack.Margin = new Padding(5);
+            btnBack.Name = "btnBack";
+            btnBack.Size = new Size(218, 72);
+            btnBack.TabIndex = 7;
+            btnBack.Text = "Back";
+            btnBack.UseVisualStyleBackColor = true;
+            btnBack.Click += btnBack_Click;
             // 
             // tabControl1
             // 
@@ -67,7 +90,7 @@
             tabControl1.Location = new Point(59, 31);
             tabControl1.Name = "tabControl1";
             tabControl1.SelectedIndex = 0;
-            tabControl1.Size = new Size(775, 407);
+            tabControl1.Size = new Size(781, 407);
             tabControl1.TabIndex = 0;
             // 
             // tabPage1
@@ -75,13 +98,26 @@
             tabPage1.BackColor = Color.Transparent;
             tabPage1.BackgroundImage = Properties.Resources.glass_background;
             tabPage1.BackgroundImageLayout = ImageLayout.Stretch;
+            tabPage1.Controls.Add(Map_Viewer1);
             tabPage1.Controls.Add(textBox1);
             tabPage1.Location = new Point(8, 46);
             tabPage1.Name = "tabPage1";
             tabPage1.Padding = new Padding(3);
-            tabPage1.Size = new Size(759, 353);
+            tabPage1.Size = new Size(765, 353);
             tabPage1.TabIndex = 0;
             tabPage1.Text = "tabPage1";
+            // 
+            // Map_Viewer1
+            // 
+            Map_Viewer1.AllowExternalDrop = true;
+            Map_Viewer1.CreationProperties = null;
+            Map_Viewer1.DefaultBackgroundColor = Color.White;
+            Map_Viewer1.Location = new Point(6, 6);
+            Map_Viewer1.Name = "Map_Viewer1";
+            Map_Viewer1.Size = new Size(398, 341);
+            Map_Viewer1.Source = new Uri("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/16/25285/37087", UriKind.Absolute);
+            Map_Viewer1.TabIndex = 1;
+            Map_Viewer1.ZoomFactor = 1D;
             // 
             // textBox1
             // 
@@ -93,21 +129,34 @@
             textBox1.Name = "textBox1";
             textBox1.ReadOnly = true;
             textBox1.ScrollBars = ScrollBars.Vertical;
-            textBox1.Size = new Size(317, 267);
+            textBox1.Size = new Size(323, 267);
             textBox1.TabIndex = 0;
             // 
             // tabPage2
             // 
             tabPage2.BackgroundImage = Properties.Resources.glass_background;
             tabPage2.BackgroundImageLayout = ImageLayout.Stretch;
+            tabPage2.Controls.Add(mapViewer2);
             tabPage2.Controls.Add(textBox2);
             tabPage2.Location = new Point(8, 46);
             tabPage2.Name = "tabPage2";
             tabPage2.Padding = new Padding(3);
-            tabPage2.Size = new Size(759, 353);
+            tabPage2.Size = new Size(765, 353);
             tabPage2.TabIndex = 1;
             tabPage2.Text = "tabPage2";
             tabPage2.UseVisualStyleBackColor = true;
+            // 
+            // mapViewer2
+            // 
+            mapViewer2.AllowExternalDrop = true;
+            mapViewer2.CreationProperties = null;
+            mapViewer2.DefaultBackgroundColor = Color.White;
+            mapViewer2.Location = new Point(20, 22);
+            mapViewer2.Name = "mapViewer2";
+            mapViewer2.Size = new Size(377, 312);
+            mapViewer2.Source = new Uri("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/16/25285/37087", UriKind.Absolute);
+            mapViewer2.TabIndex = 2;
+            mapViewer2.ZoomFactor = 1D;
             // 
             // textBox2
             // 
@@ -125,14 +174,27 @@
             // 
             tabPage3.BackgroundImage = Properties.Resources.glass_background;
             tabPage3.BackgroundImageLayout = ImageLayout.Stretch;
+            tabPage3.Controls.Add(mapViewr3);
             tabPage3.Controls.Add(textBox3);
             tabPage3.Location = new Point(8, 46);
             tabPage3.Name = "tabPage3";
             tabPage3.Padding = new Padding(3);
-            tabPage3.Size = new Size(759, 353);
+            tabPage3.Size = new Size(765, 353);
             tabPage3.TabIndex = 2;
             tabPage3.Text = "tabPage3";
             tabPage3.UseVisualStyleBackColor = true;
+            // 
+            // mapViewr3
+            // 
+            mapViewr3.AllowExternalDrop = true;
+            mapViewr3.CreationProperties = null;
+            mapViewr3.DefaultBackgroundColor = Color.White;
+            mapViewr3.Location = new Point(6, 19);
+            mapViewr3.Name = "mapViewr3";
+            mapViewr3.Size = new Size(377, 312);
+            mapViewr3.Source = new Uri("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/16/25285/37087", UriKind.Absolute);
+            mapViewr3.TabIndex = 2;
+            mapViewr3.ZoomFactor = 1D;
             // 
             // textBox3
             // 
@@ -151,14 +213,27 @@
             // 
             tabPage4.BackgroundImage = Properties.Resources.glass_background;
             tabPage4.BackgroundImageLayout = ImageLayout.Stretch;
+            tabPage4.Controls.Add(mapViewer4);
             tabPage4.Controls.Add(textBox4);
             tabPage4.Location = new Point(8, 46);
             tabPage4.Name = "tabPage4";
             tabPage4.Padding = new Padding(3);
-            tabPage4.Size = new Size(759, 353);
+            tabPage4.Size = new Size(765, 353);
             tabPage4.TabIndex = 3;
             tabPage4.Text = "tabPage4";
             tabPage4.UseVisualStyleBackColor = true;
+            // 
+            // mapViewer4
+            // 
+            mapViewer4.AllowExternalDrop = true;
+            mapViewer4.CreationProperties = null;
+            mapViewer4.DefaultBackgroundColor = Color.White;
+            mapViewer4.Location = new Point(17, 17);
+            mapViewer4.Name = "mapViewer4";
+            mapViewer4.Size = new Size(377, 312);
+            mapViewer4.Source = new Uri("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/16/25285/37087", UriKind.Absolute);
+            mapViewer4.TabIndex = 2;
+            mapViewer4.ZoomFactor = 1D;
             // 
             // textBox4
             // 
@@ -177,7 +252,7 @@
             // 
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(894, 501);
+            ClientSize = new Size(900, 501);
             Controls.Add(panel1);
             Name = "Locations_info";
             Text = "Locations_info";
@@ -185,12 +260,16 @@
             tabControl1.ResumeLayout(false);
             tabPage1.ResumeLayout(false);
             tabPage1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)Map_Viewer1).EndInit();
             tabPage2.ResumeLayout(false);
             tabPage2.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)mapViewer2).EndInit();
             tabPage3.ResumeLayout(false);
             tabPage3.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)mapViewr3).EndInit();
             tabPage4.ResumeLayout(false);
             tabPage4.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)mapViewer4).EndInit();
             ResumeLayout(false);
         }
 
@@ -206,5 +285,10 @@
         private TextBox textBox2;
         private TextBox textBox3;
         private TextBox textBox4;
+        private Microsoft.Web.WebView2.WinForms.WebView2 Map_Viewer1;
+        private Microsoft.Web.WebView2.WinForms.WebView2 mapViewer2;
+        private Microsoft.Web.WebView2.WinForms.WebView2 mapViewr3;
+        private Microsoft.Web.WebView2.WinForms.WebView2 mapViewer4;
+        private Button btnBack;
     }
 }
