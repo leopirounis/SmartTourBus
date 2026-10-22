@@ -48,7 +48,7 @@ namespace SmartTourBus
             );
         }
 
-        // 3. Οδηγίες για τον Επιβάτη & Παραγγελίες 
+        // 3. Οδηγίες για τον Επιβάτη  
         private void btnPassengerHelp_Click(object sender, EventArgs e)
         {
             SetHelpText(
@@ -59,14 +59,14 @@ namespace SmartTourBus
             );
         }
 
-        // 4. Οδηγίες για Εργαζόμενους & Roof/Solar Management
+        // 4. Οδηγίες για Εργαζόμενους 
         private void btnEmployeeHelp_Click(object sender, EventArgs e)
         {
             SetHelpText(
                 "⚡ EMPLOYEE AND ROOF MANAGEMENT\n" +
-                "• Roof & Solar Controls: Monitor real-time photovoltaic (PV) energy production and battery status.\n" +
-                "• Weather Toggles: Switch between Sunny and Raining conditions.\n" +
-                "• Safety Guards: The system automatically prevents opening the roof during rain to protect the interior."
+                "• City-Specific Context: Each employee dashboard automatically adapts and filters data based on the active city.\n" +
+                "• Roof & Solar Controls: Monitor photovoltaic energy production, battery status, and weather safety to protect the interior.\n" +
+                "• View Orders: Click to inspect active cafe orders placed by drivers and passengers.\n" 
             );
         }
 

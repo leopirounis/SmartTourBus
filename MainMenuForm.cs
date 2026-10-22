@@ -19,7 +19,7 @@ namespace SmartTourBus
         {
             InitializeComponent();
             currentTour = tour;
-            this.Text = "Κύριο Μενού - " + currentTour;
+            this.Text = "Main Menu - " + currentTour;
             if (currentTour == "Athens Tour")
             {
                 this.BackgroundImage = Properties.Resources.Athens_Tour;
