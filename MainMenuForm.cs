@@ -53,7 +53,7 @@ namespace SmartTourBus
 
         private void btnEmployee_Click(object sender, EventArgs e)
         {
-            EmployeeForm employeeWin = new EmployeeForm();
+            EmployeeForm employeeWin = new EmployeeForm(currentTour);
             employeeWin.Show();
             this.Hide();
         }

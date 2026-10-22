@@ -31,16 +31,16 @@
             btnBack = new Button();
             btnOpenRoofManagement = new Button();
             btnRecieveOrder = new Button();
+            btnViewOrders = new Button();
             SuspendLayout();
             // 
             // btnBack
             // 
             btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnBack.Location = new Point(593, 1034);
-            btnBack.Margin = new Padding(5, 5, 5, 5);
+            btnBack.Location = new Point(365, 646);
             btnBack.Name = "btnBack";
-            btnBack.Size = new Size(218, 72);
+            btnBack.Size = new Size(134, 45);
             btnBack.TabIndex = 7;
             btnBack.Text = "Back";
             btnBack.UseVisualStyleBackColor = true;
@@ -50,10 +50,9 @@
             // 
             btnOpenRoofManagement.Anchor = AnchorStyles.None;
             btnOpenRoofManagement.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnOpenRoofManagement.Location = new Point(254, 560);
-            btnOpenRoofManagement.Margin = new Padding(5, 5, 5, 5);
+            btnOpenRoofManagement.Location = new Point(156, 334);
             btnOpenRoofManagement.Name = "btnOpenRoofManagement";
-            btnOpenRoofManagement.Size = new Size(374, 61);
+            btnOpenRoofManagement.Size = new Size(230, 38);
             btnOpenRoofManagement.TabIndex = 8;
             btnOpenRoofManagement.Text = "Roof Management";
             btnOpenRoofManagement.UseVisualStyleBackColor = true;
@@ -66,17 +65,29 @@
             btnRecieveOrder.Size = new Size(75, 23);
             btnRecieveOrder.TabIndex = 0;
             // 
+            // btnViewOrders
+            // 
+            btnViewOrders.Anchor = AnchorStyles.None;
+            btnViewOrders.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnViewOrders.Location = new Point(156, 402);
+            btnViewOrders.Name = "btnViewOrders";
+            btnViewOrders.Size = new Size(230, 38);
+            btnViewOrders.TabIndex = 9;
+            btnViewOrders.Text = "View Orders";
+            btnViewOrders.UseVisualStyleBackColor = true;
+            btnViewOrders.Click += btnViewOrders_Click;
+            // 
             // EmployeeForm
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = Properties.Resources.employee;
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(830, 1125);
+            ClientSize = new Size(511, 703);
+            Controls.Add(btnViewOrders);
             Controls.Add(btnOpenRoofManagement);
             Controls.Add(btnBack);
             DoubleBuffered = true;
-            Margin = new Padding(5, 5, 5, 5);
             Name = "EmployeeForm";
             Text = "Employee ";
             FormClosing += EmployeeForm_FormClosing;
@@ -88,5 +99,6 @@
         private Button btnBack;
         private Button btnOpenRoofManagement;
         private Button btnRecieveOrder;
+        private Button btnViewOrders;
     }
 }

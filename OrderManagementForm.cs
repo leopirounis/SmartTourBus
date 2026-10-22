@@ -12,13 +12,15 @@ namespace SmartTourBus
 
         // Πίνακας για τις τιμές των 7 προϊόντων της τρέχουσας πόλης
         private double[] itemPrices = new double[7];
+        private string userRole = "Passenger"; // Fallback ρόλος
 
-        public OrderManagementForm(Form callingForm, string cityTour)
+        // Τροποποιημένος constructor που δέχεται και τον ρόλο
+        public OrderManagementForm(Form callingForm, string cityTour, string role = "Passenger")
         {
             InitializeComponent();
             this.FormClosing += new FormClosingEventHandler(OrderManagementForm_FormClosing_1);
-
             this.previousForm = callingForm;
+            this.userRole = role;
 
             if (!string.IsNullOrEmpty(cityTour))
             {
@@ -131,6 +133,11 @@ namespace SmartTourBus
         private void Pay_btn_Click(object sender, EventArgs e)
         {
             double total = 0.0;
+            string orderedItems = "";
+
+            // Λίστα για τα ονόματα των labels ανάλογα με την πόλη (ή παίρνουμε απευθείας τα Texts των Labels)
+            CheckBox[] checkBoxes = new CheckBox[7];
+            Label[] labels = new Label[] { label1, label2, label3, label4, label5, label6, label7 };
 
             for (int i = 0; i <= 6; i++)
             {
@@ -138,6 +145,10 @@ namespace SmartTourBus
                 if (found.Length > 0 && found[0] is CheckBox cb && cb.Checked)
                 {
                     total += itemPrices[i];
+                    if (labels[i] != null)
+                    {
+                        orderedItems += $"\n   - {labels[i].Text}";
+                    }
                 }
             }
 
@@ -147,7 +158,13 @@ namespace SmartTourBus
                 return;
             }
 
-            MessageBox.Show($"Your order total is €{total}.\nOrder placed successfully for {currentCity} Cafe! It will be delivered at the next stop.",
+            // Δημιουργία πλήρους αναφοράς παραγγελίας
+            string fullOrderDetails = $"Role: {userRole}\nCity: {currentCity}\nItems:{orderedItems}\nTotal: €{total:F2}";
+
+            // Αποθήκευση της παραγγελίας στο OrderStore
+            OrderStore.Orders.Add(fullOrderDetails);
+
+            MessageBox.Show($"Your order for {currentCity} Cafe has been placed successfully!",
                             "Order Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 

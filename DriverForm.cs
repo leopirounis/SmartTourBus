@@ -95,7 +95,7 @@ namespace SmartTourBus
             // Υποθέτουμε ότι η μεταβλητή cityTour περιέχει "Athens Tour", "Barcelona Tour" ή "Berlin Tour"
             string city = this.cityTour; // ή π.χ. "Barcelona Tour" ανάλογα με την επιλογή του χρήστη
 
-            OrderManagementForm orderForm = new OrderManagementForm(this, city);
+            OrderManagementForm orderForm = new OrderManagementForm(this, cityTour, "Driver");
             orderForm.Show();
             this.Hide();
 
