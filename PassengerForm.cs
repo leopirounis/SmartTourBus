@@ -161,8 +161,8 @@ namespace SmartTourBus
                 {
                     frm.ShowDialog();
                 }
-                Passenger_Menu mypassenger = new Passenger_Menu(selectedTour);
-                mypassenger.Show();
+                //Passenger_Menu mypassenger = new Passenger_Menu(selectedTour);
+                //mypassenger.Show();
 
                 isNavigatingBack = true;
                 this.Close();

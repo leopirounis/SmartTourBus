@@ -30,6 +30,7 @@
         {
             label1 = new Label();
             label2 = new Label();
+            btnNext = new Button();
             SuspendLayout();
             // 
             // label1
@@ -55,11 +56,25 @@
             label2.TabIndex = 1;
             label2.Text = "Booking Confirmed";
             // 
+            // btnNext
+            // 
+            btnNext.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            btnNext.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnNext.Location = new Point(386, 711);
+            btnNext.Margin = new Padding(5);
+            btnNext.Name = "btnNext";
+            btnNext.Size = new Size(218, 72);
+            btnNext.TabIndex = 8;
+            btnNext.Text = "Next";
+            btnNext.UseVisualStyleBackColor = true;
+            btnNext.Click += btnNext_Click;
+            // 
             // TicketForm
             // 
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(640, 813);
+            Controls.Add(btnNext);
             Controls.Add(label2);
             Controls.Add(label1);
             Name = "TicketForm";
@@ -72,5 +87,6 @@
 
         private Label label1;
         private Label label2;
+        private Button btnNext;
     }
 }

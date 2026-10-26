@@ -157,5 +157,13 @@ namespace SmartTourBus
                 this.Close();
             }
         }
+
+        private void Locations_info_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            if (!isNavigatingBack)
+            {
+                Application.Exit();
+            }
+        }
     }
 }
