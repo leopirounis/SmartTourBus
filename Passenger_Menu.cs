@@ -72,7 +72,7 @@ namespace SmartTourBus
             // Εμφανίζουμε το Κεντρικό Μενού
             Application.OpenForms["MainMenuForm"]?.Show();
 
-            
+
             this.Close();
         }
 
@@ -88,6 +88,13 @@ namespace SmartTourBus
             OrderManagementForm orderForm = new OrderManagementForm(this, tourCity, "Passenger");
             orderForm.Show();
             this.Hide();
+        }
+
+        private void buttontourg_Click(object sender, EventArgs e)
+        {
+            TourGuide tourGuideForm = new TourGuide(tourCity);
+            tourGuideForm.Show();
+            this.Close();
         }
     }
 

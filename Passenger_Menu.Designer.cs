@@ -100,6 +100,7 @@
             buttontourg.TabIndex = 9;
             buttontourg.Text = "My Tour Guide";
             buttontourg.UseVisualStyleBackColor = true;
+            buttontourg.Click += buttontourg_Click;
             // 
             // buttonpassOrder
             // 
