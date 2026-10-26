@@ -69,7 +69,7 @@
             pictureBox1.BorderStyle = BorderStyle.Fixed3D;
             pictureBox1.Image = Properties.Resources.Bus_seating;
             pictureBox1.Location = new Point(105, 112);
-            pictureBox1.Margin = new Padding(2, 2, 2, 2);
+            pictureBox1.Margin = new Padding(2);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(601, 272);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
@@ -114,7 +114,7 @@
             Controls.Add(label1);
             Controls.Add(title);
             Name = "PassengerForm";
-            Text = "Ticket";
+            Text = "Passenger Seat";
             FormClosing += PassengerForm_FormClosing;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);

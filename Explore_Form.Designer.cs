@@ -49,10 +49,9 @@
             // 
             btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnBack.Location = new Point(1086, 571);
-            btnBack.Margin = new Padding(5);
+            btnBack.Location = new Point(678, 337);
             btnBack.Name = "btnBack";
-            btnBack.Size = new Size(171, 52);
+            btnBack.Size = new Size(92, 42);
             btnBack.TabIndex = 10;
             btnBack.Text = "Back";
             btnBack.UseVisualStyleBackColor = true;
@@ -66,9 +65,10 @@
             panel1.BorderStyle = BorderStyle.Fixed3D;
             panel1.Controls.Add(button2);
             panel1.Dock = DockStyle.Fill;
-            panel1.Location = new Point(3, 3);
+            panel1.Location = new Point(2, 2);
+            panel1.Margin = new Padding(2);
             panel1.Name = "panel1";
-            panel1.Size = new Size(468, 214);
+            panel1.Size = new Size(287, 134);
             panel1.TabIndex = 15;
             // 
             // button2
@@ -76,9 +76,10 @@
             button2.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             button2.BackgroundImage = Properties.Resources.infoButton;
             button2.BackgroundImageLayout = ImageLayout.Zoom;
-            button2.Location = new Point(374, 152);
+            button2.Location = new Point(227, 94);
+            button2.Margin = new Padding(2);
             button2.Name = "button2";
-            button2.Size = new Size(67, 55);
+            button2.Size = new Size(41, 34);
             button2.TabIndex = 12;
             button2.UseVisualStyleBackColor = true;
             button2.Click += button2_Click;
@@ -91,9 +92,10 @@
             panel3.BorderStyle = BorderStyle.Fixed3D;
             panel3.Controls.Add(button1);
             panel3.Dock = DockStyle.Fill;
-            panel3.Location = new Point(477, 223);
+            panel3.Location = new Point(293, 140);
+            panel3.Margin = new Padding(2);
             panel3.Name = "panel3";
-            panel3.Size = new Size(468, 215);
+            panel3.Size = new Size(288, 134);
             panel3.TabIndex = 20;
             // 
             // button1
@@ -101,9 +103,10 @@
             button1.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             button1.BackgroundImage = Properties.Resources.infoButton;
             button1.BackgroundImageLayout = ImageLayout.Zoom;
-            button1.Location = new Point(379, 151);
+            button1.Location = new Point(231, 92);
+            button1.Margin = new Padding(2);
             button1.Name = "button1";
-            button1.Size = new Size(82, 57);
+            button1.Size = new Size(50, 36);
             button1.TabIndex = 12;
             button1.UseVisualStyleBackColor = true;
             button1.Click += button1_Click;
@@ -116,9 +119,10 @@
             panel5.BorderStyle = BorderStyle.Fixed3D;
             panel5.Controls.Add(button4);
             panel5.Dock = DockStyle.Fill;
-            panel5.Location = new Point(477, 3);
+            panel5.Location = new Point(293, 2);
+            panel5.Margin = new Padding(2);
             panel5.Name = "panel5";
-            panel5.Size = new Size(468, 214);
+            panel5.Size = new Size(288, 134);
             panel5.TabIndex = 22;
             // 
             // button4
@@ -126,9 +130,10 @@
             button4.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             button4.BackgroundImage = Properties.Resources.infoButton;
             button4.BackgroundImageLayout = ImageLayout.Zoom;
-            button4.Location = new Point(379, 152);
+            button4.Location = new Point(231, 94);
+            button4.Margin = new Padding(2);
             button4.Name = "button4";
-            button4.Size = new Size(79, 55);
+            button4.Size = new Size(49, 34);
             button4.TabIndex = 12;
             button4.UseVisualStyleBackColor = true;
             button4.Click += button4_Click;
@@ -138,9 +143,10 @@
             button3.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             button3.BackgroundImage = Properties.Resources.infoButton;
             button3.BackgroundImageLayout = ImageLayout.Zoom;
-            button3.Location = new Point(374, 144);
+            button3.Location = new Point(227, 88);
+            button3.Margin = new Padding(2);
             button3.Name = "button3";
-            button3.Size = new Size(67, 59);
+            button3.Size = new Size(41, 37);
             button3.TabIndex = 12;
             button3.UseVisualStyleBackColor = true;
             button3.Click += button3_Click;
@@ -153,9 +159,10 @@
             panel4.BorderStyle = BorderStyle.Fixed3D;
             panel4.Controls.Add(button3);
             panel4.Dock = DockStyle.Fill;
-            panel4.Location = new Point(3, 223);
+            panel4.Location = new Point(2, 140);
+            panel4.Margin = new Padding(2);
             panel4.Name = "panel4";
-            panel4.Size = new Size(468, 215);
+            panel4.Size = new Size(287, 134);
             panel4.TabIndex = 21;
             // 
             // tableLayoutPanel1
@@ -169,26 +176,28 @@
             tableLayoutPanel1.Controls.Add(panel5, 1, 0);
             tableLayoutPanel1.Controls.Add(panel4, 0, 1);
             tableLayoutPanel1.Controls.Add(panel1, 0, 0);
-            tableLayoutPanel1.Location = new Point(152, 81);
+            tableLayoutPanel1.Location = new Point(94, 51);
+            tableLayoutPanel1.Margin = new Padding(2);
             tableLayoutPanel1.Name = "tableLayoutPanel1";
             tableLayoutPanel1.RowCount = 2;
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
-            tableLayoutPanel1.Size = new Size(948, 441);
+            tableLayoutPanel1.Size = new Size(583, 276);
             tableLayoutPanel1.TabIndex = 23;
             // 
             // Explore_Form
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = Properties.Resources.tablet_blank;
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(1271, 626);
+            ClientSize = new Size(782, 391);
             Controls.Add(btnBack);
             Controls.Add(tableLayoutPanel1);
             DoubleBuffered = true;
+            Margin = new Padding(2);
             Name = "Explore_Form";
-            Text = "Explore_Form";
+            Text = "Explore";
             panel1.ResumeLayout(false);
             panel3.ResumeLayout(false);
             panel5.ResumeLayout(false);
