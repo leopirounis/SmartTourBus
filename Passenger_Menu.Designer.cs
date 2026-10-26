@@ -43,10 +43,9 @@
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 22.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.ForeColor = SystemColors.ButtonHighlight;
-            label1.Location = new Point(257, 79);
-            label1.Margin = new Padding(5, 0, 5, 0);
+            label1.Location = new Point(158, 49);
             label1.Name = "label1";
-            label1.Size = new Size(494, 81);
+            label1.Size = new Size(305, 50);
             label1.TabIndex = 0;
             label1.Text = "Passenger Menu";
             // 
@@ -54,10 +53,9 @@
             // 
             btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnBack.Location = new Point(751, 516);
-            btnBack.Margin = new Padding(5);
+            btnBack.Location = new Point(462, 322);
             btnBack.Name = "btnBack";
-            btnBack.Size = new Size(218, 72);
+            btnBack.Size = new Size(134, 45);
             btnBack.TabIndex = 6;
             btnBack.Text = "Back";
             btnBack.UseVisualStyleBackColor = true;
@@ -67,10 +65,9 @@
             // 
             btnAdmire_View.AutoSizeMode = AutoSizeMode.GrowAndShrink;
             btnAdmire_View.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnAdmire_View.Location = new Point(170, 217);
-            btnAdmire_View.Margin = new Padding(5);
+            btnAdmire_View.Location = new Point(105, 136);
             btnAdmire_View.Name = "btnAdmire_View";
-            btnAdmire_View.Size = new Size(239, 72);
+            btnAdmire_View.Size = new Size(179, 52);
             btnAdmire_View.TabIndex = 7;
             btnAdmire_View.Text = "Admire View";
             btnAdmire_View.UseVisualStyleBackColor = true;
@@ -80,10 +77,9 @@
             // 
             buttonLearnMore.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             buttonLearnMore.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            buttonLearnMore.Location = new Point(530, 217);
-            buttonLearnMore.Margin = new Padding(5);
+            buttonLearnMore.Location = new Point(326, 136);
             buttonLearnMore.Name = "buttonLearnMore";
-            buttonLearnMore.Size = new Size(294, 84);
+            buttonLearnMore.Size = new Size(181, 52);
             buttonLearnMore.TabIndex = 8;
             buttonLearnMore.Text = "Explore Nearby";
             buttonLearnMore.UseVisualStyleBackColor = true;
@@ -93,10 +89,9 @@
             // 
             buttontourg.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             buttontourg.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            buttontourg.Location = new Point(170, 338);
-            buttontourg.Margin = new Padding(5);
+            buttontourg.Location = new Point(105, 211);
             buttontourg.Name = "buttontourg";
-            buttontourg.Size = new Size(263, 84);
+            buttontourg.Size = new Size(179, 52);
             buttontourg.TabIndex = 9;
             buttontourg.Text = "My Tour Guide";
             buttontourg.UseVisualStyleBackColor = true;
@@ -106,10 +101,9 @@
             // 
             buttonpassOrder.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             buttonpassOrder.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            buttonpassOrder.Location = new Point(601, 338);
-            buttonpassOrder.Margin = new Padding(5);
+            buttonpassOrder.Location = new Point(326, 211);
             buttonpassOrder.Name = "buttonpassOrder";
-            buttonpassOrder.Size = new Size(223, 84);
+            buttonpassOrder.Size = new Size(181, 52);
             buttonpassOrder.TabIndex = 10;
             buttonpassOrder.Text = "Eat && Drink";
             buttonpassOrder.UseVisualStyleBackColor = true;
@@ -117,11 +111,11 @@
             // 
             // Passenger_Menu
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = Properties.Resources.bus_seat_tablet_morning_sunrise_wallpaper;
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(1005, 602);
+            ClientSize = new Size(618, 376);
             Controls.Add(label1);
             Controls.Add(buttonpassOrder);
             Controls.Add(buttontourg);
@@ -129,8 +123,9 @@
             Controls.Add(btnAdmire_View);
             Controls.Add(btnBack);
             DoubleBuffered = true;
+            Margin = new Padding(2, 2, 2, 2);
             Name = "Passenger_Menu";
-            Text = "Passenger_Menu";
+            Text = "Passenger Menu";
             MouseClick += Passenger_Menu_MouseClick;
             ResumeLayout(false);
             PerformLayout();
