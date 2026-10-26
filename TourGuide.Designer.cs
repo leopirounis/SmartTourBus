@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             panel1 = new Panel();
             panel3 = new Panel();
@@ -40,6 +41,7 @@
             Culturallabel1 = new Label();
             Discoverlabel1 = new Label();
             btnBack = new Button();
+            timer1 = new System.Windows.Forms.Timer(components);
             panel1.SuspendLayout();
             panel3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
@@ -73,6 +75,7 @@
             pictureBox1.Size = new Size(429, 411);
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
+            pictureBox1.Paint += pictureBox1_Paint;
             // 
             // panel2
             // 
@@ -162,6 +165,11 @@
             btnBack.UseVisualStyleBackColor = true;
             btnBack.Click += btBack_Click_2;
             // 
+            // timer1
+            // 
+            timer1.Interval = 25;
+            timer1.Tick += timer1_Tick;
+            // 
             // TourGuide
             // 
             AutoScaleDimensions = new SizeF(13F, 32F);
@@ -201,5 +209,6 @@
         private Label StopsLabel;
         private CheckBox checkBox1;
         private ListBox listBox1;
+        private System.Windows.Forms.Timer timer1;
     }
 }

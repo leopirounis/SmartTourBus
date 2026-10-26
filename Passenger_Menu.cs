@@ -92,6 +92,7 @@ namespace SmartTourBus
 
         private void buttontourg_Click(object sender, EventArgs e)
         {
+            MessageBox.Show("You are about to exit the bus. Please ensure you take all your belongings.", "Tour Starting", MessageBoxButtons.OK, MessageBoxIcon.Information);
             TourGuide tourGuideForm = new TourGuide(tourCity);
             tourGuideForm.Show();
             this.Close();
