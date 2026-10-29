@@ -53,10 +53,9 @@
             panel1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             panel1.Controls.Add(panel3);
             panel1.Controls.Add(panel2);
-            panel1.Location = new Point(34, 21);
-            panel1.Margin = new Padding(2, 2, 2, 2);
+            panel1.Location = new Point(55, 34);
             panel1.Name = "panel1";
-            panel1.Size = new Size(479, 275);
+            panel1.Size = new Size(778, 440);
             panel1.TabIndex = 0;
             // 
             // panel3
@@ -64,18 +63,16 @@
             panel3.AutoScroll = true;
             panel3.Controls.Add(pictureBox1);
             panel3.Dock = DockStyle.Fill;
-            panel3.Location = new Point(194, 0);
-            panel3.Margin = new Padding(2, 2, 2, 2);
+            panel3.Location = new Point(315, 0);
             panel3.Name = "panel3";
-            panel3.Size = new Size(285, 275);
+            panel3.Size = new Size(463, 440);
             panel3.TabIndex = 1;
             // 
             // pictureBox1
             // 
-            pictureBox1.Location = new Point(4, 8);
-            pictureBox1.Margin = new Padding(2, 2, 2, 2);
+            pictureBox1.Location = new Point(6, 13);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(264, 257);
+            pictureBox1.Size = new Size(429, 411);
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
             pictureBox1.Paint += pictureBox1_Paint;
@@ -90,19 +87,17 @@
             panel2.Controls.Add(Discoverlabel1);
             panel2.Dock = DockStyle.Left;
             panel2.Location = new Point(0, 0);
-            panel2.Margin = new Padding(2, 2, 2, 2);
             panel2.Name = "panel2";
-            panel2.Size = new Size(194, 275);
+            panel2.Size = new Size(315, 440);
             panel2.TabIndex = 0;
             // 
             // comboBox1
             // 
             comboBox1.AllowDrop = true;
             comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(2, 239);
-            comboBox1.Margin = new Padding(2, 2, 2, 2);
+            comboBox1.Location = new Point(3, 382);
             comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(150, 28);
+            comboBox1.Size = new Size(241, 40);
             comboBox1.TabIndex = 5;
             comboBox1.Text = "Find a  Bus Stop";
             // 
@@ -110,10 +105,9 @@
             // 
             StopsLabel.AutoSize = true;
             StopsLabel.Font = new Font("Segoe UI Historic", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            StopsLabel.Location = new Point(7, 205);
-            StopsLabel.Margin = new Padding(2, 0, 2, 0);
+            StopsLabel.Location = new Point(11, 328);
             StopsLabel.Name = "StopsLabel";
-            StopsLabel.Size = new Size(131, 28);
+            StopsLabel.Size = new Size(211, 45);
             StopsLabel.TabIndex = 4;
             StopsLabel.Text = "Nearby Stops";
             StopsLabel.TextAlign = ContentAlignment.MiddleCenter;
@@ -121,10 +115,9 @@
             // checkBox1
             // 
             checkBox1.AutoSize = true;
-            checkBox1.Location = new Point(7, 171);
-            checkBox1.Margin = new Padding(2, 2, 2, 2);
+            checkBox1.Location = new Point(11, 274);
             checkBox1.Name = "checkBox1";
-            checkBox1.Size = new Size(168, 24);
+            checkBox1.Size = new Size(269, 36);
             checkBox1.TabIndex = 3;
             checkBox1.Text = "Include Wine && Dine";
             checkBox1.UseVisualStyleBackColor = true;
@@ -132,20 +125,18 @@
             // listBox1
             // 
             listBox1.FormattingEnabled = true;
-            listBox1.Location = new Point(2, 79);
-            listBox1.Margin = new Padding(2, 2, 2, 2);
+            listBox1.Location = new Point(3, 126);
             listBox1.Name = "listBox1";
-            listBox1.Size = new Size(180, 84);
+            listBox1.Size = new Size(290, 132);
             listBox1.TabIndex = 2;
             // 
             // Culturallabel1
             // 
             Culturallabel1.AutoSize = true;
             Culturallabel1.Font = new Font("Segoe UI Historic", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Culturallabel1.Location = new Point(2, 42);
-            Culturallabel1.Margin = new Padding(2, 0, 2, 0);
+            Culturallabel1.Location = new Point(3, 67);
             Culturallabel1.Name = "Culturallabel1";
-            Culturallabel1.Size = new Size(126, 28);
+            Culturallabel1.Size = new Size(206, 45);
             Culturallabel1.TabIndex = 1;
             Culturallabel1.Text = "Cultural Sites";
             Culturallabel1.TextAlign = ContentAlignment.MiddleCenter;
@@ -154,10 +145,9 @@
             // 
             Discoverlabel1.AutoSize = true;
             Discoverlabel1.Font = new Font("Segoe UI Historic", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            Discoverlabel1.Location = new Point(16, 8);
-            Discoverlabel1.Margin = new Padding(2, 0, 2, 0);
+            Discoverlabel1.Location = new Point(26, 13);
             Discoverlabel1.Name = "Discoverlabel1";
-            Discoverlabel1.Size = new Size(171, 28);
+            Discoverlabel1.Size = new Size(267, 45);
             Discoverlabel1.TabIndex = 0;
             Discoverlabel1.Text = "Discover Nearby\r\n";
             Discoverlabel1.TextAlign = ContentAlignment.MiddleCenter;
@@ -166,9 +156,10 @@
             // 
             btnBack.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnBack.Font = new Font("Segoe UI", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnBack.Location = new Point(409, 301);
+            btnBack.Location = new Point(665, 482);
+            btnBack.Margin = new Padding(5);
             btnBack.Name = "btnBack";
-            btnBack.Size = new Size(132, 34);
+            btnBack.Size = new Size(214, 54);
             btnBack.TabIndex = 7;
             btnBack.Text = "Back";
             btnBack.UseVisualStyleBackColor = true;
@@ -176,20 +167,18 @@
             // 
             // timer1
             // 
-            timer1.Interval = 25;
             timer1.Tick += timer1_Tick;
             // 
             // TourGuide
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = Properties.Resources.bare_tablet;
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(550, 339);
+            ClientSize = new Size(894, 542);
             Controls.Add(btnBack);
             Controls.Add(panel1);
             DoubleBuffered = true;
-            Margin = new Padding(2, 2, 2, 2);
             Name = "TourGuide";
             Text = "Tour Guide";
             panel1.ResumeLayout(false);

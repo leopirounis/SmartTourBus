@@ -7,6 +7,7 @@ using System.Drawing.Drawing2D;
 using System.Text;
 using System.Windows.Forms;
 using static System.Windows.Forms.AxHost;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.TrackBar;
 
 
 namespace SmartTourBus
@@ -17,9 +18,7 @@ namespace SmartTourBus
         private string tourCity;
         private readonly List<PointF> trail = new List<PointF>();
         private PointF dot = new PointF(600, 400);   // starts on the plaza
-        private float dy = -3f;
-
-       
+     
         private bool moveHoriz = true;       // alternates: horizontal stretch, then vertical stretch
         private float travelled = 0;         // distance covered in the current stretch
         private float vdir = -1;             // -1 = up, +1 = down
@@ -29,6 +28,9 @@ namespace SmartTourBus
         
         private static float endX = 1000;
         private float startX = 1200 - endX;
+        
+        private TourGuideData guide;
+        private int tick;
 
 
 
@@ -37,6 +39,8 @@ namespace SmartTourBus
         {
             InitializeComponent();
             this.tourCity = tourCity;
+            guide = new TourGuideData(tourCity);
+
             if (tourCity == "Athens Tour")
             {
                 pictureBox1.SizeMode = PictureBoxSizeMode.AutoSize;
@@ -54,6 +58,7 @@ namespace SmartTourBus
                 pictureBox1.Image = Properties.Resources.city_barcelona;
             }
             
+            RefreshLists();
             timer1.Start();
         }
 
@@ -75,6 +80,8 @@ namespace SmartTourBus
 
         private void btBack_Click_2(object sender, EventArgs e)
         {
+            timer1.Stop();
+            MessageBox.Show("Thank you for using the Tour Guide! We hope you enjoyed your tour.");
             isNavigatingBack = true;
             Passenger_Menu passengerMenu = new Passenger_Menu(tourCity);
             passengerMenu.Show();
@@ -82,8 +89,8 @@ namespace SmartTourBus
         }
 
 
-        
 
+        // ---- the timer and drawing ----
 
         private void timer1_Tick(object sender, EventArgs e)
         {
@@ -106,6 +113,8 @@ namespace SmartTourBus
 
             trail.Add(dot);
             pictureBox1.Invalidate();
+            if (++tick % 15 == 0) RefreshLists();
+
         }
 
 
@@ -129,6 +138,32 @@ namespace SmartTourBus
 
         }
 
-       
+        // ---- Populating the lists of nearby sites and stops ----
+
+        private void RefreshLists()
+        {
+            listBox1.BeginUpdate();
+            listBox1.Items.Clear();
+            listBox1.Items.AddRange(guide.Sites(dot, checkBox1.Checked));
+            if (comboBox1.DroppedDown) return;   // don't disturb an open dropdown
+
+            string keep = comboBox1.SelectedItem is string s ? TourGuideData.NameOf(s) : null;
+            string[] rows = guide.Stops(dot);
+
+            comboBox1.BeginUpdate();
+            comboBox1.Items.Clear();
+            comboBox1.Items.AddRange(rows);
+            if (keep != null)   // keep the chosen stop selected as the distances change
+                comboBox1.SelectedIndex = Array.FindIndex(rows, r => TourGuideData.NameOf(r) == keep);
+            comboBox1.EndUpdate();
+
+
+
+            listBox1.EndUpdate();
+        }
+
+
+
+
     }
 }
