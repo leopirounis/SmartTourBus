@@ -15,8 +15,7 @@ namespace SmartTourBus
             // Αυτό λέει στο πρόγραμμα: "Όταν πατηθεί το X, τρέξε τη μέθοδο AIVacuumForm_FormClosing"
             this.FormClosing += new FormClosingEventHandler(AIVacuumForm_FormClosing);
 
-            // --- ΝΕΟΣ ΚΩΔΙΚΑΣ: Εικόνα φόντου κατά την εκκίνηση ---
-            // (Άλλαξε το 'vacuum_init' με το πραγματικό όνομα της εικόνας σου στα Resources)
+            // Εικόνα φόντου κατά την εκκίνηση ---
             this.BackgroundImage = Properties.Resources.vacuum_inistialising;
             this.BackgroundImageLayout = ImageLayout.Stretch;
 

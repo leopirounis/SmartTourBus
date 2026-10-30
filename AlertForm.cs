@@ -10,7 +10,7 @@ namespace SmartTourBus
         {
             InitializeComponent();
 
-            // Ρυθμίσεις εμφάνισης παραθύρου (να μοιάζει με popup)
+            // Ρυθμίσεις εμφάνισης παραθύρου 
             this.FormBorderStyle = FormBorderStyle.FixedDialog;
             this.StartPosition = FormStartPosition.CenterParent;
             this.ControlBox = false; // Κρύβει το X πάνω δεξιά για να πατάνε υποχρεωτικά το OK
@@ -67,7 +67,6 @@ namespace SmartTourBus
 
         private void btnOk_Click_1(object sender, EventArgs e)
         {
-            // Κλείνει το αναδυόμενο παράθυρο
             this.Close();
         }
     }
